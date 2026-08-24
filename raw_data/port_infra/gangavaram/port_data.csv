@@ -1,0 +1,2 @@
+port_id,port_name,country,max_loa,max_beam,max_draft,channel_depth,max_dwt,berth_length,cargo_handling_rate,cargo_equipment,tidal_restrictions,daylight_restrictions,pilotage_restrictions,weather_restrictions,avg_loading_time,avg_discharge_time
+3,Gangavaram,India,305.0,50.0,18.5,21.0,200000,2200.0,80000.0,"High-capacity continuous ship unloaders, conveyor belts, rapid load-out system","Deep-water all-weather port, tidal range 1.5m",24/7 operations,Compulsory private port pilotage,Deep breakwater protection,32.0,40.0

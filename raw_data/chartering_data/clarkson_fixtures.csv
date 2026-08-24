@@ -1,0 +1,575 @@
+fixture_date,charter_type,vessel_class,cargo_quantity,route,freight_rate,contract_duration,num_voyages,laycan,demurrage_rate,bunker_clause,actual_cost
+2015-01-04,Time Charter,Panamax,75000,Tanjung Bara to Paradip,13.69,3 Months,7,2015-01-14 to 2015-01-24,32532.73,Standard BAF with quarterly review,1123280.75
+2015-01-11,COA,Capesize,170000,Newcastle to Dhamra,28.46,3 Months,5,2015-01-21 to 2015-01-31,21394.62,Standard BAF with quarterly review,4947049.77
+2015-01-18,COA,Capesize,170000,Dampier to Paradip,14.83,Single Voyage,4,2015-01-28 to 2015-02-07,20286.76,Standard BAF with quarterly review,2632941.72
+2015-01-25,COA,Capesize,170000,Gladstone to Visakhapatnam,15.21,6 Months,7,2015-02-04 to 2015-02-14,32100.37,Standard BAF with quarterly review,2689532.25
+2015-02-01,Voyage Charter,Panamax,75000,South Africa to Gangavaram,24.08,1 Year,11,2015-02-11 to 2015-02-21,37974.6,Standard BAF with quarterly review,1857059.27
+2015-02-08,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,21.25,1 Year,9,2015-02-18 to 2015-02-28,26784.6,Standard BAF with quarterly review,1249696.99
+2015-02-15,COA,Panamax,75000,Tanjung Bara to Paradip,14.1,3 Months,7,2015-02-25 to 2015-03-07,24678.65,Standard BAF with quarterly review,1143407.98
+2015-02-22,COA,Capesize,170000,Gladstone to Visakhapatnam,26.85,3 Months,2,2015-03-04 to 2015-03-14,18675.66,Standard BAF with quarterly review,4665533.29
+2015-03-01,COA,Capesize,170000,Richards Bay to Paradip,30.4,3 Months,2,2015-03-11 to 2015-03-21,30812.41,Standard BAF with quarterly review,5243190.85
+2015-03-08,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,27.61,Single Voyage,4,2015-03-18 to 2015-03-28,19627.18,Standard BAF with quarterly review,4824784.94
+2015-03-15,COA,Capesize,170000,Richards Bay to Paradip,18.85,6 Months,3,2015-03-25 to 2015-04-04,19236.91,Standard BAF with quarterly review,3335709.37
+2015-03-22,Time Charter,Capesize,170000,Newcastle to Dhamra,26.83,1 Year,10,2015-04-01 to 2015-04-11,21841.33,Standard BAF with quarterly review,4681986.16
+2015-03-29,Time Charter,Capesize,170000,Dampier to Paradip,27.14,1 Year,5,2015-04-08 to 2015-04-18,34474.76,Standard BAF with quarterly review,4692556.94
+2015-04-05,COA,Capesize,170000,Richards Bay to Paradip,31.91,Single Voyage,4,2015-04-15 to 2015-04-25,24054.11,Standard BAF with quarterly review,5492780.73
+2015-04-12,Time Charter,Panamax,75000,Tanjung Bara to Paradip,26.48,3 Months,8,2015-04-22 to 2015-05-02,31709.9,Standard BAF with quarterly review,2058845.07
+2015-04-19,Time Charter,Panamax,75000,Tanjung Bara to Paradip,23.37,6 Months,5,2015-04-29 to 2015-05-09,37425.39,Standard BAF with quarterly review,1891305.61
+2015-04-26,Time Charter,Capesize,170000,Dampier to Paradip,15.24,1 Year,2,2015-05-06 to 2015-05-16,18750.29,Standard BAF with quarterly review,2670564.7
+2015-05-03,COA,Supramax,55000,Bunbury to Visakhapatnam,14.43,1 Year,1,2015-05-13 to 2015-05-23,26436.32,Standard BAF with quarterly review,913064.72
+2015-05-10,Voyage Charter,Supramax,55000,Muara Berau to Haldia,26.24,Single Voyage,8,2015-05-20 to 2015-05-30,17789.11,Standard BAF with quarterly review,1574660.71
+2015-05-17,COA,Panamax,75000,South Africa to Gangavaram,16.56,6 Months,2,2015-05-27 to 2015-06-06,17421.77,Standard BAF with quarterly review,1372639.13
+2015-05-24,COA,Capesize,170000,Newcastle to Dhamra,26.23,6 Months,7,2015-06-03 to 2015-06-13,15312.72,Standard BAF with quarterly review,4517493.08
+2015-05-31,COA,Capesize,170000,Dampier to Paradip,28.82,1 Year,10,2015-06-10 to 2015-06-20,29958.83,Standard BAF with quarterly review,4981907.4
+2015-06-07,COA,Supramax,55000,Muara Berau to Haldia,14.56,1 Year,10,2015-06-17 to 2015-06-27,23064.16,Standard BAF with quarterly review,946233.78
+2015-06-14,Voyage Charter,Supramax,55000,Muara Berau to Haldia,27.68,6 Months,10,2015-06-24 to 2015-07-04,29733.39,Standard BAF with quarterly review,1608348.63
+2015-06-21,Voyage Charter,Supramax,55000,Muara Berau to Haldia,22.38,Single Voyage,1,2015-07-01 to 2015-07-11,28510.02,Standard BAF with quarterly review,1288424.21
+2015-06-28,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,29.89,Single Voyage,6,2015-07-08 to 2015-07-18,33108.23,Standard BAF with quarterly review,2306898.67
+2015-07-05,Voyage Charter,Capesize,170000,Richards Bay to Paradip,30.8,3 Months,6,2015-07-15 to 2015-07-25,31151.41,Standard BAF with quarterly review,5327449.85
+2015-07-12,Time Charter,Supramax,55000,Muara Berau to Haldia,26.22,1 Year,8,2015-07-22 to 2015-08-01,28464.15,Standard BAF with quarterly review,1582805.12
+2015-07-19,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,28.87,6 Months,8,2015-07-29 to 2015-08-08,16707.91,Standard BAF with quarterly review,5041047.63
+2015-07-26,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,20.25,Single Voyage,5,2015-08-05 to 2015-08-15,33278.0,Standard BAF with quarterly review,3545394.16
+2015-08-02,COA,Supramax,55000,Bunbury to Visakhapatnam,31.92,1 Year,3,2015-08-12 to 2015-08-22,25565.35,Standard BAF with quarterly review,1866128.46
+2015-08-09,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,26.04,6 Months,11,2015-08-19 to 2015-08-29,26222.1,Standard BAF with quarterly review,2003482.66
+2015-08-16,Voyage Charter,Panamax,75000,South Africa to Gangavaram,31.11,1 Year,4,2015-08-26 to 2015-09-05,18135.46,Standard BAF with quarterly review,2416139.3
+2015-08-23,Voyage Charter,Panamax,75000,South Africa to Gangavaram,29.53,Single Voyage,1,2015-09-02 to 2015-09-12,18984.85,Standard BAF with quarterly review,2359813.77
+2015-08-30,Time Charter,Panamax,75000,Tanjung Bara to Paradip,26.43,3 Months,11,2015-09-09 to 2015-09-19,31066.39,Standard BAF with quarterly review,2047351.22
+2015-09-06,COA,Capesize,170000,Newcastle to Dhamra,15.79,Single Voyage,6,2015-09-16 to 2015-09-26,33717.42,Standard BAF with quarterly review,2753795.53
+2015-09-13,Voyage Charter,Panamax,75000,South Africa to Gangavaram,15.81,6 Months,5,2015-09-23 to 2015-10-03,37694.37,Standard BAF with quarterly review,1259980.63
+2015-09-20,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,12.98,3 Months,9,2015-09-30 to 2015-10-10,27679.22,Standard BAF with quarterly review,778285.72
+2015-09-27,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,16.7,3 Months,4,2015-10-07 to 2015-10-17,29197.66,Standard BAF with quarterly review,2951307.4
+2015-10-04,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,16.61,1 Year,11,2015-10-14 to 2015-10-24,25565.08,Standard BAF with quarterly review,2898959.78
+2015-10-11,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,33.51,Single Voyage,7,2015-10-21 to 2015-10-31,15784.11,Standard BAF with quarterly review,1904579.71
+2015-10-18,Time Charter,Capesize,170000,Richards Bay to Paradip,23.61,6 Months,6,2015-10-28 to 2015-11-07,17057.09,Standard BAF with quarterly review,4102893.61
+2015-10-25,COA,Capesize,170000,Newcastle to Dhamra,16.81,Single Voyage,3,2015-11-04 to 2015-11-14,25629.38,Standard BAF with quarterly review,2910371.49
+2015-11-01,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,14.18,1 Year,8,2015-11-11 to 2015-11-21,36999.69,Standard BAF with quarterly review,2524706.11
+2015-11-08,COA,Supramax,55000,Muara Berau to Haldia,23.42,3 Months,1,2015-11-18 to 2015-11-28,16996.19,Standard BAF with quarterly review,1358408.34
+2015-11-15,COA,Capesize,170000,Dampier to Paradip,32.42,6 Months,4,2015-11-25 to 2015-12-05,34537.68,Standard BAF with quarterly review,5605562.23
+2015-11-22,COA,Capesize,170000,Newcastle to Dhamra,27.28,3 Months,7,2015-12-02 to 2015-12-12,24490.31,Standard BAF with quarterly review,4737683.11
+2015-11-29,COA,Supramax,55000,Muara Berau to Haldia,32.76,1 Year,2,2015-12-09 to 2015-12-19,28917.58,Standard BAF with quarterly review,1915620.94
+2015-12-06,Voyage Charter,Capesize,170000,Newcastle to Dhamra,18.58,3 Months,1,2015-12-16 to 2015-12-26,34080.1,Standard BAF with quarterly review,3246247.42
+2015-12-13,Time Charter,Panamax,75000,South Africa to Gangavaram,21.55,3 Months,7,2015-12-23 to 2016-01-02,16610.11,Standard BAF with quarterly review,1670348.14
+2015-12-20,COA,Capesize,170000,Dampier to Paradip,32.07,6 Months,5,2015-12-30 to 2016-01-09,16146.57,Standard BAF with quarterly review,5591060.54
+2015-12-27,COA,Capesize,170000,Dampier to Paradip,28.79,Single Voyage,2,2016-01-06 to 2016-01-16,24821.47,Standard BAF with quarterly review,5041690.85
+2016-01-03,COA,Capesize,170000,Richards Bay to Paradip,16.05,3 Months,6,2016-01-13 to 2016-01-23,15277.84,Standard BAF with quarterly review,2857627.24
+2016-01-10,Time Charter,Panamax,75000,Tanjung Bara to Paradip,22.01,Single Voyage,7,2016-01-20 to 2016-01-30,37342.94,Standard BAF with quarterly review,1750858.06
+2016-01-17,COA,Supramax,55000,Muara Berau to Haldia,13.01,1 Year,10,2016-01-27 to 2016-02-06,22222.46,Standard BAF with quarterly review,790477.38
+2016-01-24,Voyage Charter,Panamax,75000,South Africa to Gangavaram,18.31,3 Months,9,2016-02-03 to 2016-02-13,32401.34,Standard BAF with quarterly review,1456606.57
+2016-01-31,Voyage Charter,Capesize,170000,Dampier to Paradip,19.4,3 Months,5,2016-02-10 to 2016-02-20,29603.14,Standard BAF with quarterly review,3358063.85
+2016-02-07,Voyage Charter,Capesize,170000,Newcastle to Dhamra,31.35,1 Year,4,2016-02-17 to 2016-02-27,30285.69,Standard BAF with quarterly review,5387385.45
+2016-02-14,Voyage Charter,Supramax,55000,Muara Berau to Haldia,19.12,Single Voyage,3,2016-02-24 to 2016-03-05,32475.23,Standard BAF with quarterly review,1183002.9
+2016-02-21,COA,Panamax,75000,South Africa to Gangavaram,29.85,1 Year,4,2016-03-02 to 2016-03-12,27693.05,Standard BAF with quarterly review,2375959.19
+2016-02-28,Time Charter,Supramax,55000,Muara Berau to Haldia,16.05,3 Months,2,2016-03-09 to 2016-03-19,25162.38,Standard BAF with quarterly review,950277.35
+2016-03-06,COA,Supramax,55000,Bunbury to Visakhapatnam,22.52,6 Months,11,2016-03-16 to 2016-03-26,37964.1,Standard BAF with quarterly review,1297220.06
+2016-03-13,COA,Supramax,55000,Muara Berau to Haldia,22.74,6 Months,11,2016-03-23 to 2016-04-02,32367.19,Standard BAF with quarterly review,1364954.61
+2016-03-20,Time Charter,Capesize,170000,Richards Bay to Paradip,27.45,1 Year,1,2016-03-30 to 2016-04-09,19388.54,Standard BAF with quarterly review,4769149.13
+2016-03-27,Time Charter,Panamax,75000,South Africa to Gangavaram,17.32,3 Months,9,2016-04-06 to 2016-04-16,29684.77,Standard BAF with quarterly review,1356639.33
+2016-04-03,Time Charter,Capesize,170000,Dampier to Paradip,19.82,3 Months,10,2016-04-13 to 2016-04-23,35494.4,Standard BAF with quarterly review,3488205.9
+2016-04-10,COA,Supramax,55000,Bunbury to Visakhapatnam,16.7,Single Voyage,4,2016-04-20 to 2016-04-30,30232.48,Standard BAF with quarterly review,974279.1
+2016-04-17,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,32.26,6 Months,3,2016-04-27 to 2016-05-07,22847.44,Standard BAF with quarterly review,2504618.77
+2016-04-24,Time Charter,Capesize,170000,Richards Bay to Paradip,24.63,1 Year,5,2016-05-04 to 2016-05-14,28190.78,Standard BAF with quarterly review,4237719.7
+2016-05-01,Voyage Charter,Capesize,170000,Newcastle to Dhamra,14.63,3 Months,2,2016-05-11 to 2016-05-21,35417.09,Standard BAF with quarterly review,2545638.1
+2016-05-08,COA,Capesize,170000,Gladstone to Visakhapatnam,17.12,6 Months,3,2016-05-18 to 2016-05-28,21414.59,Standard BAF with quarterly review,2993594.31
+2016-05-15,COA,Capesize,170000,Newcastle to Dhamra,28.3,Single Voyage,7,2016-05-25 to 2016-06-04,32750.08,Standard BAF with quarterly review,4912004.7
+2016-05-22,Time Charter,Capesize,170000,Richards Bay to Paradip,17.1,6 Months,6,2016-06-01 to 2016-06-11,28129.96,Standard BAF with quarterly review,2998623.5
+2016-05-29,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,16.55,1 Year,7,2016-06-08 to 2016-06-18,35011.34,Standard BAF with quarterly review,2957936.32
+2016-06-05,COA,Capesize,170000,Dampier to Paradip,27.92,Single Voyage,3,2016-06-15 to 2016-06-25,21828.77,Standard BAF with quarterly review,4874673.74
+2016-06-12,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,33.13,Single Voyage,4,2016-06-22 to 2016-07-02,20997.83,Standard BAF with quarterly review,1927337.84
+2016-06-19,COA,Supramax,55000,Bunbury to Visakhapatnam,18.8,Single Voyage,11,2016-06-29 to 2016-07-09,36092.35,Standard BAF with quarterly review,1152467.77
+2016-06-26,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,27.52,1 Year,2,2016-07-06 to 2016-07-16,30105.36,Standard BAF with quarterly review,2124365.82
+2016-07-03,Time Charter,Panamax,75000,Tanjung Bara to Paradip,23.98,3 Months,1,2016-07-13 to 2016-07-23,24187.94,Standard BAF with quarterly review,1906281.83
+2016-07-10,COA,Capesize,170000,Richards Bay to Paradip,13.7,1 Year,11,2016-07-20 to 2016-07-30,37437.45,Standard BAF with quarterly review,2381530.98
+2016-07-17,Time Charter,Panamax,75000,South Africa to Gangavaram,33.38,6 Months,6,2016-07-27 to 2016-08-06,17041.55,Standard BAF with quarterly review,2558341.28
+2016-07-24,COA,Capesize,170000,Dampier to Paradip,15.27,3 Months,3,2016-08-03 to 2016-08-13,29501.47,Standard BAF with quarterly review,2707969.17
+2016-07-31,COA,Capesize,170000,Richards Bay to Paradip,29.82,Single Voyage,10,2016-08-10 to 2016-08-20,20261.6,Standard BAF with quarterly review,5217127.36
+2016-08-07,Voyage Charter,Capesize,170000,Dampier to Paradip,19.92,1 Year,6,2016-08-17 to 2016-08-27,28728.08,Standard BAF with quarterly review,3437724.41
+2016-08-14,Time Charter,Panamax,75000,Tanjung Bara to Paradip,18.02,1 Year,6,2016-08-24 to 2016-09-03,32758.36,Standard BAF with quarterly review,1440890.22
+2016-08-21,Voyage Charter,Supramax,55000,Muara Berau to Haldia,33.82,3 Months,5,2016-08-31 to 2016-09-10,32757.88,Standard BAF with quarterly review,1962835.83
+2016-08-28,COA,Supramax,55000,Muara Berau to Haldia,25.48,Single Voyage,4,2016-09-07 to 2016-09-17,19589.92,Standard BAF with quarterly review,1480163.25
+2016-09-04,Voyage Charter,Panamax,75000,South Africa to Gangavaram,15.48,Single Voyage,10,2016-09-14 to 2016-09-24,28501.9,Standard BAF with quarterly review,1308962.38
+2016-09-11,COA,Supramax,55000,Bunbury to Visakhapatnam,15.96,3 Months,2,2016-09-21 to 2016-10-01,32073.89,Standard BAF with quarterly review,993078.66
+2016-09-18,Voyage Charter,Capesize,170000,Newcastle to Dhamra,32.77,3 Months,10,2016-09-28 to 2016-10-08,15811.6,Standard BAF with quarterly review,5680684.54
+2016-09-25,Time Charter,Supramax,55000,Muara Berau to Haldia,15.93,3 Months,11,2016-10-05 to 2016-10-15,31522.24,Standard BAF with quarterly review,974305.8
+2016-10-02,Time Charter,Capesize,170000,Richards Bay to Paradip,33.77,1 Year,8,2016-10-12 to 2016-10-22,19712.13,Standard BAF with quarterly review,5865401.04
+2016-10-09,COA,Supramax,55000,Bunbury to Visakhapatnam,23.85,Single Voyage,11,2016-10-19 to 2016-10-29,22597.56,Standard BAF with quarterly review,1411964.94
+2016-10-16,COA,Capesize,170000,Newcastle to Dhamra,22.85,Single Voyage,1,2016-10-26 to 2016-11-05,21599.73,Standard BAF with quarterly review,3987488.29
+2016-10-23,COA,Panamax,75000,Tanjung Bara to Paradip,14.31,1 Year,1,2016-11-02 to 2016-11-12,27024.19,Standard BAF with quarterly review,1167723.55
+2016-10-30,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,21.2,6 Months,8,2016-11-09 to 2016-11-19,29765.52,Standard BAF with quarterly review,3712493.65
+2016-11-06,COA,Panamax,75000,Tanjung Bara to Paradip,30.16,6 Months,2,2016-11-16 to 2016-11-26,23352.61,Standard BAF with quarterly review,2405791.6
+2016-11-13,Voyage Charter,Supramax,55000,Muara Berau to Haldia,33.02,6 Months,2,2016-11-23 to 2016-12-03,29837.01,Standard BAF with quarterly review,1915828.18
+2016-11-20,Time Charter,Panamax,75000,South Africa to Gangavaram,17.28,1 Year,7,2016-11-30 to 2016-12-10,37699.9,Standard BAF with quarterly review,1405615.43
+2016-11-27,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,28.98,1 Year,10,2016-12-07 to 2016-12-17,34902.67,Standard BAF with quarterly review,4991452.66
+2016-12-04,COA,Supramax,55000,Muara Berau to Haldia,23.91,1 Year,5,2016-12-14 to 2016-12-24,32576.07,Standard BAF with quarterly review,1451032.02
+2016-12-11,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,13.48,6 Months,8,2016-12-21 to 2016-12-31,29794.74,Standard BAF with quarterly review,802098.63
+2016-12-18,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,12.81,Single Voyage,1,2016-12-28 to 2017-01-07,20552.97,Standard BAF with quarterly review,815048.21
+2016-12-25,Time Charter,Capesize,170000,Newcastle to Dhamra,26.58,1 Year,11,2017-01-04 to 2017-01-14,15196.73,Standard BAF with quarterly review,4645669.51
+2017-01-01,COA,Capesize,170000,Dampier to Paradip,25.84,3 Months,11,2017-01-11 to 2017-01-21,15346.23,Standard BAF with quarterly review,4468555.96
+2017-01-08,COA,Capesize,170000,Newcastle to Dhamra,25.62,3 Months,6,2017-01-18 to 2017-01-28,23941.59,Standard BAF with quarterly review,4495997.95
+2017-01-15,Time Charter,Capesize,170000,Newcastle to Dhamra,33.62,6 Months,9,2017-01-25 to 2017-02-04,32428.12,Standard BAF with quarterly review,5820155.99
+2017-01-22,Time Charter,Panamax,75000,South Africa to Gangavaram,21.67,Single Voyage,5,2017-02-01 to 2017-02-11,20787.73,Standard BAF with quarterly review,1698105.39
+2017-01-29,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,32.36,6 Months,3,2017-02-08 to 2017-02-18,19724.91,Standard BAF with quarterly review,5635821.86
+2017-02-05,COA,Supramax,55000,Bunbury to Visakhapatnam,26.39,6 Months,10,2017-02-15 to 2017-02-25,21606.89,Standard BAF with quarterly review,1530870.83
+2017-02-12,COA,Capesize,170000,Gladstone to Visakhapatnam,20.71,1 Year,1,2017-02-22 to 2017-03-04,29681.35,Standard BAF with quarterly review,3654464.59
+2017-02-19,COA,Capesize,170000,Gladstone to Visakhapatnam,13.29,6 Months,1,2017-03-01 to 2017-03-11,16836.46,Standard BAF with quarterly review,2367998.93
+2017-02-26,Time Charter,Supramax,55000,Muara Berau to Haldia,18.12,3 Months,8,2017-03-08 to 2017-03-18,35385.13,Standard BAF with quarterly review,1053977.28
+2017-03-05,Voyage Charter,Capesize,170000,Dampier to Paradip,27.8,3 Months,10,2017-03-15 to 2017-03-25,28946.97,Standard BAF with quarterly review,4790278.18
+2017-03-12,COA,Panamax,75000,South Africa to Gangavaram,29.41,3 Months,2,2017-03-22 to 2017-04-01,28205.47,Standard BAF with quarterly review,2350208.01
+2017-03-19,COA,Supramax,55000,Bunbury to Visakhapatnam,19.1,Single Voyage,5,2017-03-29 to 2017-04-08,31346.49,Standard BAF with quarterly review,1175376.56
+2017-03-26,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,21.28,1 Year,9,2017-04-05 to 2017-04-15,35554.57,Standard BAF with quarterly review,1293517.06
+2017-04-02,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,27.04,3 Months,5,2017-04-12 to 2017-04-22,33240.93,Standard BAF with quarterly review,4713045.99
+2017-04-09,Time Charter,Capesize,170000,Newcastle to Dhamra,33.05,Single Voyage,7,2017-04-19 to 2017-04-29,37499.09,Standard BAF with quarterly review,5688574.84
+2017-04-16,Time Charter,Capesize,170000,Richards Bay to Paradip,28.78,Single Voyage,3,2017-04-26 to 2017-05-06,37792.41,Standard BAF with quarterly review,5036150.44
+2017-04-23,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,22.15,1 Year,8,2017-05-03 to 2017-05-13,24685.26,Standard BAF with quarterly review,3915239.58
+2017-04-30,Time Charter,Supramax,55000,Muara Berau to Haldia,15.23,3 Months,7,2017-05-10 to 2017-05-20,20881.35,Standard BAF with quarterly review,944424.23
+2017-05-07,Time Charter,Capesize,170000,Newcastle to Dhamra,15.09,3 Months,11,2017-05-17 to 2017-05-27,28866.64,Standard BAF with quarterly review,2678184.02
+2017-05-14,Voyage Charter,Capesize,170000,Newcastle to Dhamra,25.45,3 Months,2,2017-05-24 to 2017-06-03,29123.72,Standard BAF with quarterly review,4388170.11
+2017-05-21,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,20.38,3 Months,10,2017-05-31 to 2017-06-10,30853.25,Standard BAF with quarterly review,3596761.16
+2017-05-28,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,26.49,1 Year,5,2017-06-07 to 2017-06-17,34920.46,Standard BAF with quarterly review,1592082.69
+2017-06-04,COA,Capesize,170000,Newcastle to Dhamra,14.86,6 Months,7,2017-06-14 to 2017-06-24,19700.46,Standard BAF with quarterly review,2651493.05
+2017-06-11,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,20.08,1 Year,2,2017-06-21 to 2017-07-01,23063.8,Standard BAF with quarterly review,1157026.09
+2017-06-18,Time Charter,Supramax,55000,Muara Berau to Haldia,27.17,3 Months,8,2017-06-28 to 2017-07-08,30593.83,Standard BAF with quarterly review,1591017.31
+2017-06-25,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,25.08,3 Months,4,2017-07-05 to 2017-07-15,34293.97,Standard BAF with quarterly review,4395466.28
+2017-07-02,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,16.72,6 Months,2,2017-07-12 to 2017-07-22,35874.74,Standard BAF with quarterly review,1365955.88
+2017-07-09,Time Charter,Capesize,170000,Dampier to Paradip,24.56,1 Year,11,2017-07-19 to 2017-07-29,26866.17,Standard BAF with quarterly review,4293959.12
+2017-07-16,COA,Panamax,75000,South Africa to Gangavaram,18.84,3 Months,5,2017-07-26 to 2017-08-05,17694.04,Standard BAF with quarterly review,1554314.34
+2017-07-23,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,22.05,1 Year,1,2017-08-02 to 2017-08-12,37090.98,Standard BAF with quarterly review,1738894.19
+2017-07-30,Voyage Charter,Capesize,170000,Newcastle to Dhamra,22.96,1 Year,10,2017-08-09 to 2017-08-19,21490.12,Standard BAF with quarterly review,4005577.56
+2017-08-06,Voyage Charter,Capesize,170000,Dampier to Paradip,20.48,3 Months,6,2017-08-16 to 2017-08-26,23597.5,Standard BAF with quarterly review,3542553.36
+2017-08-13,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,21.05,6 Months,8,2017-08-23 to 2017-09-02,30319.57,Standard BAF with quarterly review,1223177.32
+2017-08-20,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,18.26,Single Voyage,6,2017-08-30 to 2017-09-09,34405.59,Standard BAF with quarterly review,3195645.61
+2017-08-27,COA,Panamax,75000,South Africa to Gangavaram,24.78,6 Months,8,2017-09-06 to 2017-09-16,15487.75,Standard BAF with quarterly review,1934266.32
+2017-09-03,Time Charter,Panamax,75000,South Africa to Gangavaram,32.14,Single Voyage,11,2017-09-13 to 2017-09-23,24586.63,Standard BAF with quarterly review,2552527.96
+2017-09-10,Time Charter,Panamax,75000,South Africa to Gangavaram,15.24,3 Months,6,2017-09-20 to 2017-09-30,26435.68,Standard BAF with quarterly review,1206996.53
+2017-09-17,Time Charter,Capesize,170000,Newcastle to Dhamra,17.28,6 Months,11,2017-09-27 to 2017-10-07,35332.95,Standard BAF with quarterly review,3010741.8
+2017-09-24,Time Charter,Capesize,170000,Newcastle to Dhamra,14.55,6 Months,6,2017-10-04 to 2017-10-14,23971.88,Standard BAF with quarterly review,2540039.83
+2017-10-01,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,29.82,3 Months,3,2017-10-11 to 2017-10-21,21115.09,Standard BAF with quarterly review,5178993.17
+2017-10-08,Voyage Charter,Supramax,55000,Muara Berau to Haldia,18.14,3 Months,1,2017-10-18 to 2017-10-28,35129.09,Standard BAF with quarterly review,1081085.85
+2017-10-15,COA,Panamax,75000,South Africa to Gangavaram,30.96,1 Year,8,2017-10-25 to 2017-11-04,15363.04,Standard BAF with quarterly review,2454760.9
+2017-10-22,Time Charter,Panamax,75000,South Africa to Gangavaram,25.63,6 Months,7,2017-11-01 to 2017-11-11,21472.29,Standard BAF with quarterly review,2032048.48
+2017-10-29,COA,Capesize,170000,Newcastle to Dhamra,31.38,1 Year,4,2017-11-08 to 2017-11-18,26749.25,Standard BAF with quarterly review,5425350.82
+2017-11-05,COA,Capesize,170000,Gladstone to Visakhapatnam,15.51,3 Months,1,2017-11-15 to 2017-11-25,26359.23,Standard BAF with quarterly review,2747711.19
+2017-11-12,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,13.26,3 Months,10,2017-11-22 to 2017-12-02,20725.12,Standard BAF with quarterly review,2398025.89
+2017-11-19,Voyage Charter,Capesize,170000,Richards Bay to Paradip,30.66,1 Year,10,2017-11-29 to 2017-12-09,17940.63,Standard BAF with quarterly review,5267534.21
+2017-11-26,Time Charter,Supramax,55000,Muara Berau to Haldia,14.01,1 Year,4,2017-12-06 to 2017-12-16,30494.93,Standard BAF with quarterly review,884340.31
+2017-12-03,Time Charter,Panamax,75000,South Africa to Gangavaram,16.26,Single Voyage,6,2017-12-13 to 2017-12-23,27933.08,Standard BAF with quarterly review,1322222.85
+2017-12-10,Voyage Charter,Supramax,55000,Muara Berau to Haldia,22.97,6 Months,9,2017-12-20 to 2017-12-30,19533.14,Standard BAF with quarterly review,1363504.69
+2017-12-17,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,33.48,Single Voyage,1,2017-12-27 to 2018-01-06,22402.14,Standard BAF with quarterly review,1891925.96
+2017-12-24,COA,Capesize,170000,Gladstone to Visakhapatnam,12.84,Single Voyage,1,2018-01-03 to 2018-01-13,32509.55,Standard BAF with quarterly review,2270472.21
+2017-12-31,Time Charter,Panamax,75000,Tanjung Bara to Paradip,28.98,Single Voyage,1,2018-01-10 to 2018-01-20,28958.17,Standard BAF with quarterly review,2294176.37
+2018-01-07,Time Charter,Capesize,170000,Dampier to Paradip,17.31,Single Voyage,2,2018-01-17 to 2018-01-27,32968.65,Standard BAF with quarterly review,3069769.8
+2018-01-14,COA,Supramax,55000,Bunbury to Visakhapatnam,22.01,6 Months,8,2018-01-24 to 2018-02-03,25753.02,Standard BAF with quarterly review,1330253.52
+2018-01-21,Voyage Charter,Panamax,75000,South Africa to Gangavaram,27.52,1 Year,6,2018-01-31 to 2018-02-10,17718.55,Standard BAF with quarterly review,2185656.54
+2018-01-28,Time Charter,Supramax,55000,Muara Berau to Haldia,22.35,6 Months,8,2018-02-07 to 2018-02-17,27213.43,Standard BAF with quarterly review,1375151.77
+2018-02-04,COA,Supramax,55000,Bunbury to Visakhapatnam,23.97,6 Months,3,2018-02-14 to 2018-02-24,33442.37,Standard BAF with quarterly review,1449813.52
+2018-02-11,Voyage Charter,Capesize,170000,Richards Bay to Paradip,27.33,Single Voyage,8,2018-02-21 to 2018-03-03,30487.29,Standard BAF with quarterly review,4768976.86
+2018-02-18,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,18.39,6 Months,10,2018-02-28 to 2018-03-10,34039.01,Standard BAF with quarterly review,3224049.14
+2018-02-25,COA,Capesize,170000,Newcastle to Dhamra,13.16,Single Voyage,4,2018-03-07 to 2018-03-17,37468.07,Standard BAF with quarterly review,2358815.31
+2018-03-04,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,14.77,3 Months,9,2018-03-14 to 2018-03-24,31293.15,Standard BAF with quarterly review,2607996.23
+2018-03-11,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,23.87,1 Year,3,2018-03-21 to 2018-03-31,19648.46,Standard BAF with quarterly review,1862584.45
+2018-03-18,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,26.36,6 Months,3,2018-03-28 to 2018-04-07,23872.7,Standard BAF with quarterly review,2072599.67
+2018-03-25,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,14.19,3 Months,6,2018-04-04 to 2018-04-14,22190.22,Standard BAF with quarterly review,2520868.19
+2018-04-01,COA,Supramax,55000,Bunbury to Visakhapatnam,27.51,1 Year,2,2018-04-11 to 2018-04-21,21747.96,Standard BAF with quarterly review,1611553.17
+2018-04-08,Time Charter,Panamax,75000,Tanjung Bara to Paradip,28.9,Single Voyage,8,2018-04-18 to 2018-04-28,22671.09,Standard BAF with quarterly review,2277639.17
+2018-04-15,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,12.53,6 Months,5,2018-04-25 to 2018-05-05,30729.04,Standard BAF with quarterly review,2277655.14
+2018-04-22,Time Charter,Capesize,170000,Dampier to Paradip,13.69,6 Months,10,2018-05-02 to 2018-05-12,33220.7,Standard BAF with quarterly review,2430861.97
+2018-04-29,Voyage Charter,Capesize,170000,Dampier to Paradip,24.39,1 Year,3,2018-05-09 to 2018-05-19,30536.68,Standard BAF with quarterly review,4235024.66
+2018-05-06,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,30.44,Single Voyage,9,2018-05-16 to 2018-05-26,27856.64,Standard BAF with quarterly review,2416783.39
+2018-05-13,Time Charter,Capesize,170000,Dampier to Paradip,27.6,1 Year,9,2018-05-23 to 2018-06-02,19665.33,Standard BAF with quarterly review,4781522.94
+2018-05-20,COA,Panamax,75000,Tanjung Bara to Paradip,28.51,6 Months,7,2018-05-30 to 2018-06-09,16392.26,Standard BAF with quarterly review,2195616.35
+2018-05-27,Voyage Charter,Capesize,170000,Richards Bay to Paradip,30.13,3 Months,3,2018-06-06 to 2018-06-16,35476.13,Standard BAF with quarterly review,5211185.8
+2018-06-03,COA,Supramax,55000,Muara Berau to Haldia,13.41,1 Year,2,2018-06-13 to 2018-06-23,33561.71,Standard BAF with quarterly review,844856.88
+2018-06-10,Voyage Charter,Supramax,55000,Muara Berau to Haldia,30.92,Single Voyage,11,2018-06-20 to 2018-06-30,20106.97,Standard BAF with quarterly review,1795196.56
+2018-06-17,Voyage Charter,Capesize,170000,Dampier to Paradip,33.82,6 Months,9,2018-06-27 to 2018-07-07,19089.42,Standard BAF with quarterly review,5884967.75
+2018-06-24,Voyage Charter,Supramax,55000,Muara Berau to Haldia,22.17,3 Months,1,2018-07-04 to 2018-07-14,32846.01,Standard BAF with quarterly review,1338724.23
+2018-07-01,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,22.9,3 Months,6,2018-07-11 to 2018-07-21,22245.76,Standard BAF with quarterly review,4000415.71
+2018-07-08,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,23.14,Single Voyage,1,2018-07-18 to 2018-07-28,35496.57,Standard BAF with quarterly review,1379072.18
+2018-07-15,COA,Capesize,170000,Gladstone to Visakhapatnam,18.29,1 Year,10,2018-07-25 to 2018-08-04,26804.93,Standard BAF with quarterly review,3162740.11
+2018-07-22,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,31.95,6 Months,8,2018-08-01 to 2018-08-11,27142.63,Standard BAF with quarterly review,5530857.27
+2018-07-29,COA,Capesize,170000,Dampier to Paradip,25.53,1 Year,10,2018-08-08 to 2018-08-18,19846.11,Standard BAF with quarterly review,4409423.91
+2018-08-05,COA,Capesize,170000,Richards Bay to Paradip,14.99,1 Year,10,2018-08-15 to 2018-08-25,33077.53,Standard BAF with quarterly review,2631560.02
+2018-08-12,Time Charter,Supramax,55000,Muara Berau to Haldia,30.61,6 Months,11,2018-08-22 to 2018-09-01,34296.38,Standard BAF with quarterly review,1749579.21
+2018-08-19,Time Charter,Supramax,55000,Muara Berau to Haldia,30.2,3 Months,1,2018-08-29 to 2018-09-08,27452.69,Standard BAF with quarterly review,1796577.07
+2018-08-26,COA,Capesize,170000,Gladstone to Visakhapatnam,20.9,3 Months,1,2018-09-05 to 2018-09-15,31077.18,Standard BAF with quarterly review,3617105.57
+2018-09-02,Voyage Charter,Supramax,55000,Muara Berau to Haldia,14.93,3 Months,9,2018-09-12 to 2018-09-22,25255.89,Standard BAF with quarterly review,964810.26
+2018-09-09,Time Charter,Capesize,170000,Dampier to Paradip,29.84,1 Year,5,2018-09-19 to 2018-09-29,19289.46,Standard BAF with quarterly review,5172848.31
+2018-09-16,COA,Capesize,170000,Dampier to Paradip,30.21,1 Year,3,2018-09-26 to 2018-10-06,18285.89,Standard BAF with quarterly review,5189244.47
+2018-09-23,COA,Capesize,170000,Dampier to Paradip,21.94,3 Months,7,2018-10-03 to 2018-10-13,37782.61,Standard BAF with quarterly review,3864671.93
+2018-09-30,COA,Supramax,55000,Muara Berau to Haldia,26.53,6 Months,10,2018-10-10 to 2018-10-20,29935.88,Standard BAF with quarterly review,1513166.03
+2018-10-07,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,32.7,1 Year,10,2018-10-17 to 2018-10-27,24588.94,Standard BAF with quarterly review,1875182.04
+2018-10-14,COA,Supramax,55000,Bunbury to Visakhapatnam,17.41,1 Year,10,2018-10-24 to 2018-11-03,21716.0,Standard BAF with quarterly review,1039481.99
+2018-10-21,Voyage Charter,Supramax,55000,Muara Berau to Haldia,27.74,1 Year,10,2018-10-31 to 2018-11-10,34378.24,Standard BAF with quarterly review,1636989.54
+2018-10-28,Voyage Charter,Capesize,170000,Richards Bay to Paradip,29.51,3 Months,8,2018-11-07 to 2018-11-17,33887.58,Standard BAF with quarterly review,5166545.14
+2018-11-04,Voyage Charter,Panamax,75000,South Africa to Gangavaram,28.9,3 Months,8,2018-11-14 to 2018-11-24,35700.46,Standard BAF with quarterly review,2296179.67
+2018-11-11,COA,Capesize,170000,Richards Bay to Paradip,21.6,Single Voyage,2,2018-11-21 to 2018-12-01,23848.39,Standard BAF with quarterly review,3817874.97
+2018-11-18,Voyage Charter,Supramax,55000,Muara Berau to Haldia,14.81,3 Months,7,2018-11-28 to 2018-12-08,17450.89,Standard BAF with quarterly review,891900.87
+2018-11-25,Time Charter,Capesize,170000,Richards Bay to Paradip,24.96,6 Months,3,2018-12-05 to 2018-12-15,32297.22,Standard BAF with quarterly review,4353233.84
+2018-12-02,COA,Capesize,170000,Dampier to Paradip,31.54,6 Months,10,2018-12-12 to 2018-12-22,17664.19,Standard BAF with quarterly review,5451762.8
+2018-12-09,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,26.4,3 Months,3,2018-12-19 to 2018-12-29,19608.92,Standard BAF with quarterly review,2044211.75
+2018-12-16,COA,Supramax,55000,Muara Berau to Haldia,13.58,1 Year,1,2018-12-26 to 2019-01-05,15047.31,Standard BAF with quarterly review,810573.75
+2018-12-23,Voyage Charter,Capesize,170000,Newcastle to Dhamra,28.62,6 Months,3,2019-01-02 to 2019-01-12,16259.6,Standard BAF with quarterly review,4920476.02
+2018-12-30,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,14.57,3 Months,3,2019-01-09 to 2019-01-19,15089.07,Standard BAF with quarterly review,950983.68
+2019-01-06,Time Charter,Capesize,170000,Dampier to Paradip,16.05,Single Voyage,5,2019-01-16 to 2019-01-26,35527.93,Standard BAF with quarterly review,2843224.74
+2019-01-13,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,13.14,Single Voyage,10,2019-01-23 to 2019-02-02,18783.22,Standard BAF with quarterly review,2347962.31
+2019-01-20,Time Charter,Capesize,170000,Richards Bay to Paradip,22.78,1 Year,2,2019-01-30 to 2019-02-09,29055.03,Standard BAF with quarterly review,3969945.2
+2019-01-27,Voyage Charter,Capesize,170000,Newcastle to Dhamra,17.71,6 Months,2,2019-02-06 to 2019-02-16,34638.88,Standard BAF with quarterly review,3108962.12
+2019-02-03,Voyage Charter,Capesize,170000,Richards Bay to Paradip,32.23,Single Voyage,11,2019-02-13 to 2019-02-23,33536.76,Standard BAF with quarterly review,5590101.3
+2019-02-10,Time Charter,Supramax,55000,Muara Berau to Haldia,20.37,6 Months,10,2019-02-20 to 2019-03-02,36809.21,Standard BAF with quarterly review,1262350.78
+2019-02-17,Time Charter,Capesize,170000,Dampier to Paradip,17.81,3 Months,9,2019-02-27 to 2019-03-09,36659.48,Standard BAF with quarterly review,3123019.32
+2019-02-24,COA,Panamax,75000,Tanjung Bara to Paradip,22.37,Single Voyage,7,2019-03-06 to 2019-03-16,20160.93,Standard BAF with quarterly review,1763992.37
+2019-03-03,COA,Panamax,75000,South Africa to Gangavaram,24.97,Single Voyage,10,2019-03-13 to 2019-03-23,35415.91,Standard BAF with quarterly review,2001287.1
+2019-03-10,Voyage Charter,Capesize,170000,Dampier to Paradip,30.53,1 Year,1,2019-03-20 to 2019-03-30,20035.7,Standard BAF with quarterly review,5331441.2
+2019-03-17,Voyage Charter,Supramax,55000,Muara Berau to Haldia,25.39,6 Months,9,2019-03-27 to 2019-04-06,37695.07,Standard BAF with quarterly review,1472187.86
+2019-03-24,Time Charter,Capesize,170000,Dampier to Paradip,18.75,1 Year,11,2019-04-03 to 2019-04-13,34472.96,Standard BAF with quarterly review,3286053.99
+2019-03-31,COA,Supramax,55000,Bunbury to Visakhapatnam,28.86,1 Year,5,2019-04-10 to 2019-04-20,17943.16,Standard BAF with quarterly review,1732007.9
+2019-04-07,Time Charter,Panamax,75000,South Africa to Gangavaram,26.91,1 Year,10,2019-04-17 to 2019-04-27,26477.5,Standard BAF with quarterly review,2089191.98
+2019-04-14,Time Charter,Supramax,55000,Muara Berau to Haldia,22.22,6 Months,3,2019-04-24 to 2019-05-04,27656.41,Standard BAF with quarterly review,1296393.41
+2019-04-21,COA,Capesize,170000,Gladstone to Visakhapatnam,26.33,1 Year,3,2019-05-01 to 2019-05-11,19777.96,Standard BAF with quarterly review,4580278.53
+2019-04-28,Voyage Charter,Panamax,75000,South Africa to Gangavaram,19.7,3 Months,2,2019-05-08 to 2019-05-18,18456.6,Standard BAF with quarterly review,1588130.47
+2019-05-05,Voyage Charter,Capesize,170000,Richards Bay to Paradip,22.85,3 Months,2,2019-05-15 to 2019-05-25,24842.96,Standard BAF with quarterly review,3991305.27
+2019-05-12,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,14.74,Single Voyage,2,2019-05-22 to 2019-06-01,20604.06,Standard BAF with quarterly review,2650256.03
+2019-05-19,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,32.59,1 Year,3,2019-05-29 to 2019-06-08,34049.9,Standard BAF with quarterly review,1930011.26
+2019-05-26,Time Charter,Capesize,170000,Dampier to Paradip,16.05,1 Year,4,2019-06-05 to 2019-06-15,26657.05,Standard BAF with quarterly review,2850150.5
+2019-06-02,COA,Panamax,75000,Tanjung Bara to Paradip,18.06,Single Voyage,2,2019-06-12 to 2019-06-22,34804.54,Standard BAF with quarterly review,1450928.76
+2019-06-09,COA,Capesize,170000,Gladstone to Visakhapatnam,28.81,1 Year,10,2019-06-19 to 2019-06-29,18338.28,Standard BAF with quarterly review,5037969.36
+2019-06-16,COA,Capesize,170000,Newcastle to Dhamra,29.54,3 Months,8,2019-06-26 to 2019-07-06,25554.76,Standard BAF with quarterly review,5139478.05
+2019-06-23,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,18.55,1 Year,8,2019-07-03 to 2019-07-13,17042.25,Standard BAF with quarterly review,1161078.87
+2019-06-30,Time Charter,Panamax,75000,Tanjung Bara to Paradip,14.35,6 Months,4,2019-07-10 to 2019-07-20,36001.49,Standard BAF with quarterly review,1160944.99
+2019-07-07,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,21.87,3 Months,6,2019-07-17 to 2019-07-27,17784.38,Standard BAF with quarterly review,1769645.42
+2019-07-14,Time Charter,Supramax,55000,Muara Berau to Haldia,22.75,Single Voyage,6,2019-07-24 to 2019-08-03,37791.47,Standard BAF with quarterly review,1325627.55
+2019-07-21,Time Charter,Capesize,170000,Richards Bay to Paradip,28.98,3 Months,9,2019-07-31 to 2019-08-10,18802.87,Standard BAF with quarterly review,4984697.13
+2019-07-28,Voyage Charter,Panamax,75000,South Africa to Gangavaram,32.64,3 Months,3,2019-08-07 to 2019-08-17,29003.67,Standard BAF with quarterly review,2508473.93
+2019-08-04,COA,Supramax,55000,Muara Berau to Haldia,15.48,1 Year,11,2019-08-14 to 2019-08-24,30374.53,Standard BAF with quarterly review,931650.27
+2019-08-11,Voyage Charter,Capesize,170000,Newcastle to Dhamra,14.34,3 Months,11,2019-08-21 to 2019-08-31,26957.73,Standard BAF with quarterly review,2561314.19
+2019-08-18,Voyage Charter,Capesize,170000,Richards Bay to Paradip,14.69,1 Year,10,2019-08-28 to 2019-09-07,27992.55,Standard BAF with quarterly review,2572321.41
+2019-08-25,Time Charter,Panamax,75000,South Africa to Gangavaram,18.78,1 Year,5,2019-09-04 to 2019-09-14,27676.38,Standard BAF with quarterly review,1486860.02
+2019-09-01,COA,Panamax,75000,South Africa to Gangavaram,21.97,6 Months,11,2019-09-11 to 2019-09-21,28604.94,Standard BAF with quarterly review,1771359.68
+2019-09-08,Time Charter,Supramax,55000,Muara Berau to Haldia,24.42,1 Year,1,2019-09-18 to 2019-09-28,27948.17,Standard BAF with quarterly review,1490060.24
+2019-09-15,COA,Panamax,75000,South Africa to Gangavaram,19.31,6 Months,3,2019-09-25 to 2019-10-05,33234.09,Standard BAF with quarterly review,1576825.12
+2019-09-22,Time Charter,Capesize,170000,Dampier to Paradip,15.86,3 Months,6,2019-10-02 to 2019-10-12,21238.93,Standard BAF with quarterly review,2817805.48
+2019-09-29,COA,Capesize,170000,Gladstone to Visakhapatnam,23.5,Single Voyage,5,2019-10-09 to 2019-10-19,31277.21,Standard BAF with quarterly review,4048900.57
+2019-10-06,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,19.01,1 Year,7,2019-10-16 to 2019-10-26,31480.59,Standard BAF with quarterly review,1541144.95
+2019-10-13,COA,Capesize,170000,Dampier to Paradip,29.46,Single Voyage,4,2019-10-23 to 2019-11-02,19105.39,Standard BAF with quarterly review,5118617.76
+2019-10-20,Time Charter,Panamax,75000,Tanjung Bara to Paradip,16.65,Single Voyage,1,2019-10-30 to 2019-11-09,31809.57,Standard BAF with quarterly review,1357537.11
+2019-10-27,COA,Capesize,170000,Gladstone to Visakhapatnam,29.11,6 Months,6,2019-11-06 to 2019-11-16,22707.08,Standard BAF with quarterly review,5015580.04
+2019-11-03,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,26.07,6 Months,3,2019-11-13 to 2019-11-23,19501.35,Standard BAF with quarterly review,4539920.24
+2019-11-10,Voyage Charter,Capesize,170000,Dampier to Paradip,27.35,Single Voyage,4,2019-11-20 to 2019-11-30,35398.71,Standard BAF with quarterly review,4758145.56
+2019-11-17,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,18.78,1 Year,2,2019-11-27 to 2019-12-07,26505.2,Standard BAF with quarterly review,1513947.75
+2019-11-24,COA,Panamax,75000,South Africa to Gangavaram,24.46,6 Months,4,2019-12-04 to 2019-12-14,17107.46,Standard BAF with quarterly review,1948944.19
+2019-12-01,COA,Capesize,170000,Newcastle to Dhamra,22.63,1 Year,11,2019-12-11 to 2019-12-21,20807.19,Standard BAF with quarterly review,3982657.09
+2019-12-08,COA,Panamax,75000,Tanjung Bara to Paradip,26.72,1 Year,6,2019-12-18 to 2019-12-28,16574.53,Standard BAF with quarterly review,2073525.53
+2019-12-15,Time Charter,Capesize,170000,Richards Bay to Paradip,32.08,1 Year,4,2019-12-25 to 2020-01-04,29086.45,Standard BAF with quarterly review,5579478.38
+2019-12-22,Time Charter,Capesize,170000,Newcastle to Dhamra,22.65,3 Months,5,2020-01-01 to 2020-01-11,35560.53,Standard BAF with quarterly review,3944428.57
+2019-12-29,COA,Capesize,170000,Richards Bay to Paradip,25.84,Single Voyage,5,2020-01-08 to 2020-01-18,33251.0,Standard BAF with quarterly review,4492557.6
+2020-01-05,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,13.14,6 Months,7,2020-01-15 to 2020-01-25,25502.49,Standard BAF with quarterly review,2366761.03
+2020-01-12,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,33.03,Single Voyage,4,2020-01-22 to 2020-02-01,28702.56,Standard BAF with quarterly review,1941450.71
+2020-01-19,Voyage Charter,Capesize,170000,Dampier to Paradip,22.82,1 Year,1,2020-01-29 to 2020-02-08,15832.52,Standard BAF with quarterly review,4020606.2
+2020-01-26,COA,Panamax,75000,South Africa to Gangavaram,14.96,1 Year,9,2020-02-05 to 2020-02-15,20253.14,Standard BAF with quarterly review,1211506.22
+2020-02-02,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,24.78,1 Year,7,2020-02-12 to 2020-02-22,31554.37,Standard BAF with quarterly review,4315192.16
+2020-02-09,COA,Supramax,55000,Bunbury to Visakhapatnam,26.88,6 Months,8,2020-02-19 to 2020-02-29,33072.1,Standard BAF with quarterly review,1595646.81
+2020-02-16,COA,Capesize,170000,Dampier to Paradip,22.71,6 Months,5,2020-02-26 to 2020-03-07,29118.47,Standard BAF with quarterly review,3978988.13
+2020-02-23,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,16.05,1 Year,6,2020-03-04 to 2020-03-14,36669.9,Standard BAF with quarterly review,2845107.32
+2020-03-01,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,30.41,1 Year,2,2020-03-11 to 2020-03-21,25554.82,Standard BAF with quarterly review,5282613.56
+2020-03-08,COA,Capesize,170000,Newcastle to Dhamra,25.85,3 Months,8,2020-03-18 to 2020-03-28,35353.04,Standard BAF with quarterly review,4459097.32
+2020-03-15,Voyage Charter,Capesize,170000,Dampier to Paradip,15.4,1 Year,8,2020-03-25 to 2020-04-04,23845.83,Standard BAF with quarterly review,2715558.51
+2020-03-22,Voyage Charter,Supramax,55000,Muara Berau to Haldia,19.44,1 Year,1,2020-04-01 to 2020-04-11,20022.71,Standard BAF with quarterly review,1179665.91
+2020-03-29,COA,Capesize,170000,Gladstone to Visakhapatnam,32.31,Single Voyage,5,2020-04-08 to 2020-04-18,25897.24,Standard BAF with quarterly review,5596896.89
+2020-04-05,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,23.9,3 Months,5,2020-04-15 to 2020-04-25,21977.74,Standard BAF with quarterly review,1854616.01
+2020-04-12,COA,Capesize,170000,Newcastle to Dhamra,27.56,Single Voyage,1,2020-04-22 to 2020-05-02,35050.6,Standard BAF with quarterly review,4793781.36
+2020-04-19,Voyage Charter,Supramax,55000,Muara Berau to Haldia,18.52,Single Voyage,4,2020-04-29 to 2020-05-09,37989.96,Standard BAF with quarterly review,1161532.66
+2020-04-26,Voyage Charter,Panamax,75000,South Africa to Gangavaram,19.3,6 Months,10,2020-05-06 to 2020-05-16,31144.25,Standard BAF with quarterly review,1555059.08
+2020-05-03,COA,Capesize,170000,Dampier to Paradip,17.83,6 Months,10,2020-05-13 to 2020-05-23,30571.04,Standard BAF with quarterly review,3082834.09
+2020-05-10,Time Charter,Capesize,170000,Richards Bay to Paradip,17.8,6 Months,2,2020-05-20 to 2020-05-30,31836.97,Standard BAF with quarterly review,3147726.19
+2020-05-17,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,19.6,3 Months,2,2020-05-27 to 2020-06-06,21826.06,Standard BAF with quarterly review,3408766.42
+2020-05-24,Voyage Charter,Capesize,170000,Richards Bay to Paradip,15.89,6 Months,8,2020-06-03 to 2020-06-13,26183.5,Standard BAF with quarterly review,2850375.67
+2020-05-31,Voyage Charter,Capesize,170000,Dampier to Paradip,30.89,3 Months,1,2020-06-10 to 2020-06-20,20391.14,Standard BAF with quarterly review,5320591.06
+2020-06-07,Voyage Charter,Capesize,170000,Richards Bay to Paradip,20.42,1 Year,5,2020-06-17 to 2020-06-27,35591.25,Standard BAF with quarterly review,3576403.04
+2020-06-14,COA,Supramax,55000,Bunbury to Visakhapatnam,29.28,6 Months,9,2020-06-24 to 2020-07-04,15109.86,Standard BAF with quarterly review,1680814.55
+2020-06-21,COA,Capesize,170000,Dampier to Paradip,14.99,1 Year,1,2020-07-01 to 2020-07-11,25523.23,Standard BAF with quarterly review,2628017.37
+2020-06-28,COA,Capesize,170000,Richards Bay to Paradip,25.62,Single Voyage,10,2020-07-08 to 2020-07-18,24870.48,Standard BAF with quarterly review,4445201.61
+2020-07-05,Time Charter,Capesize,170000,Dampier to Paradip,31.88,Single Voyage,3,2020-07-15 to 2020-07-25,36229.68,Standard BAF with quarterly review,5562272.03
+2020-07-12,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,13.53,1 Year,2,2020-07-22 to 2020-08-01,16830.34,Standard BAF with quarterly review,2438082.28
+2020-07-19,Voyage Charter,Supramax,55000,Muara Berau to Haldia,29.92,Single Voyage,6,2020-07-29 to 2020-08-08,22254.6,Standard BAF with quarterly review,1779355.63
+2020-07-26,Time Charter,Supramax,55000,Muara Berau to Haldia,23.87,1 Year,2,2020-08-05 to 2020-08-15,28211.48,Standard BAF with quarterly review,1440064.3
+2020-08-02,Voyage Charter,Supramax,55000,Muara Berau to Haldia,17.38,1 Year,7,2020-08-12 to 2020-08-22,26840.33,Standard BAF with quarterly review,1072168.43
+2020-08-09,COA,Capesize,170000,Richards Bay to Paradip,32.31,1 Year,5,2020-08-19 to 2020-08-29,26529.68,Standard BAF with quarterly review,5557696.67
+2020-08-16,COA,Supramax,55000,Muara Berau to Haldia,25.97,3 Months,1,2020-08-26 to 2020-09-05,29789.05,Standard BAF with quarterly review,1522219.19
+2020-08-23,COA,Capesize,170000,Gladstone to Visakhapatnam,25.55,3 Months,9,2020-09-02 to 2020-09-12,28192.01,Standard BAF with quarterly review,4422773.85
+2020-08-30,Voyage Charter,Supramax,55000,Muara Berau to Haldia,24.65,1 Year,8,2020-09-09 to 2020-09-19,20399.16,Standard BAF with quarterly review,1406022.08
+2020-09-06,Time Charter,Supramax,55000,Muara Berau to Haldia,24.59,1 Year,1,2020-09-16 to 2020-09-26,35010.47,Standard BAF with quarterly review,1454190.0
+2020-09-13,Time Charter,Capesize,170000,Dampier to Paradip,22.4,1 Year,9,2020-09-23 to 2020-10-03,31717.9,Standard BAF with quarterly review,3900649.66
+2020-09-20,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,15.77,Single Voyage,8,2020-09-30 to 2020-10-10,17360.58,Standard BAF with quarterly review,1238179.13
+2020-09-27,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,15.41,3 Months,7,2020-10-07 to 2020-10-17,27108.45,Standard BAF with quarterly review,1216932.13
+2020-10-04,Time Charter,Panamax,75000,Tanjung Bara to Paradip,33.28,3 Months,10,2020-10-14 to 2020-10-24,30878.64,Standard BAF with quarterly review,2572812.6
+2020-10-11,Time Charter,Capesize,170000,Newcastle to Dhamra,17.45,Single Voyage,11,2020-10-21 to 2020-10-31,21229.21,Standard BAF with quarterly review,3100533.13
+2020-10-18,Time Charter,Panamax,75000,South Africa to Gangavaram,21.28,1 Year,8,2020-10-28 to 2020-11-07,28680.06,Standard BAF with quarterly review,1696552.21
+2020-10-25,Time Charter,Panamax,75000,South Africa to Gangavaram,16.06,3 Months,10,2020-11-04 to 2020-11-14,28920.61,Standard BAF with quarterly review,1302389.81
+2020-11-01,Time Charter,Panamax,75000,South Africa to Gangavaram,18.69,6 Months,1,2020-11-11 to 2020-11-21,15346.96,Standard BAF with quarterly review,1531507.94
+2020-11-08,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,15.34,3 Months,8,2020-11-18 to 2020-11-28,25313.37,Standard BAF with quarterly review,1208022.25
+2020-11-15,COA,Capesize,170000,Richards Bay to Paradip,25.58,Single Voyage,1,2020-11-25 to 2020-12-05,15316.12,Standard BAF with quarterly review,4498396.86
+2020-11-22,COA,Supramax,55000,Bunbury to Visakhapatnam,22.08,3 Months,6,2020-12-02 to 2020-12-12,20048.51,Standard BAF with quarterly review,1305276.64
+2020-11-29,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,23.87,3 Months,10,2020-12-09 to 2020-12-19,18338.79,Standard BAF with quarterly review,4127499.82
+2020-12-06,COA,Capesize,170000,Newcastle to Dhamra,14.03,3 Months,4,2020-12-16 to 2020-12-26,34530.41,Standard BAF with quarterly review,2445255.65
+2020-12-13,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,14.8,3 Months,8,2020-12-23 to 2021-01-02,37828.87,Standard BAF with quarterly review,2614683.09
+2020-12-20,COA,Capesize,170000,Gladstone to Visakhapatnam,23.05,6 Months,3,2020-12-30 to 2021-01-09,16695.54,Standard BAF with quarterly review,4022322.58
+2020-12-27,COA,Capesize,170000,Gladstone to Visakhapatnam,31.05,Single Voyage,1,2021-01-06 to 2021-01-16,20311.88,Standard BAF with quarterly review,5374178.93
+2021-01-03,Voyage Charter,Capesize,170000,Dampier to Paradip,28.15,Single Voyage,3,2021-01-13 to 2021-01-23,27814.35,Standard BAF with quarterly review,4840490.86
+2021-01-10,COA,Capesize,170000,Newcastle to Dhamra,31.14,6 Months,2,2021-01-20 to 2021-01-30,16280.04,Standard BAF with quarterly review,5419219.69
+2021-01-17,COA,Panamax,75000,Tanjung Bara to Paradip,29.0,Single Voyage,10,2021-01-27 to 2021-02-06,35344.2,Standard BAF with quarterly review,2273063.19
+2021-01-24,Time Charter,Panamax,75000,South Africa to Gangavaram,13.3,1 Year,11,2021-02-03 to 2021-02-13,15964.5,Standard BAF with quarterly review,1087354.69
+2021-01-31,COA,Capesize,170000,Richards Bay to Paradip,32.3,3 Months,11,2021-02-10 to 2021-02-20,36205.38,Standard BAF with quarterly review,5602750.3
+2021-02-07,Time Charter,Capesize,170000,Newcastle to Dhamra,27.18,1 Year,8,2021-02-17 to 2021-02-27,30673.93,Standard BAF with quarterly review,4724157.21
+2021-02-14,Voyage Charter,Supramax,55000,Muara Berau to Haldia,15.54,Single Voyage,11,2021-02-24 to 2021-03-06,32124.87,Standard BAF with quarterly review,961515.14
+2021-02-21,COA,Capesize,170000,Gladstone to Visakhapatnam,19.1,3 Months,10,2021-03-03 to 2021-03-13,27945.22,Standard BAF with quarterly review,3364285.22
+2021-02-28,Time Charter,Capesize,170000,Dampier to Paradip,33.7,6 Months,6,2021-03-10 to 2021-03-20,24320.88,Standard BAF with quarterly review,5834762.96
+2021-03-07,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,17.62,Single Voyage,7,2021-03-17 to 2021-03-27,32923.09,Standard BAF with quarterly review,1078765.42
+2021-03-14,COA,Capesize,170000,Dampier to Paradip,12.85,3 Months,8,2021-03-24 to 2021-04-03,21831.55,Standard BAF with quarterly review,2302062.32
+2021-03-21,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,16.92,3 Months,1,2021-03-31 to 2021-04-10,17110.99,Standard BAF with quarterly review,1044276.78
+2021-03-28,COA,Supramax,55000,Muara Berau to Haldia,25.84,1 Year,5,2021-04-07 to 2021-04-17,34340.54,Standard BAF with quarterly review,1501289.48
+2021-04-04,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,24.86,1 Year,1,2021-04-14 to 2021-04-24,16111.54,Standard BAF with quarterly review,1465897.61
+2021-04-11,Time Charter,Panamax,75000,Tanjung Bara to Paradip,25.7,6 Months,9,2021-04-21 to 2021-05-01,35017.76,Standard BAF with quarterly review,1988684.17
+2021-04-18,Voyage Charter,Capesize,170000,Newcastle to Dhamra,32.86,6 Months,2,2021-04-28 to 2021-05-08,26556.87,Standard BAF with quarterly review,5726877.71
+2021-04-25,Voyage Charter,Capesize,170000,Dampier to Paradip,30.69,3 Months,5,2021-05-05 to 2021-05-15,24297.43,Standard BAF with quarterly review,5285528.08
+2021-05-02,COA,Capesize,170000,Newcastle to Dhamra,24.45,6 Months,8,2021-05-12 to 2021-05-22,22212.38,Standard BAF with quarterly review,4223695.4
+2021-05-09,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,14.03,Single Voyage,11,2021-05-19 to 2021-05-29,15620.94,Standard BAF with quarterly review,2463967.27
+2021-05-16,Voyage Charter,Capesize,170000,Dampier to Paradip,27.25,6 Months,10,2021-05-26 to 2021-06-05,23153.9,Standard BAF with quarterly review,4768070.44
+2021-05-23,COA,Capesize,170000,Dampier to Paradip,30.68,Single Voyage,9,2021-06-02 to 2021-06-12,22116.43,Standard BAF with quarterly review,5354967.28
+2021-05-30,COA,Capesize,170000,Richards Bay to Paradip,15.73,3 Months,10,2021-06-09 to 2021-06-19,19361.85,Standard BAF with quarterly review,2736468.2
+2021-06-06,COA,Capesize,170000,Gladstone to Visakhapatnam,31.43,6 Months,11,2021-06-16 to 2021-06-26,28146.49,Standard BAF with quarterly review,5472116.9
+2021-06-13,COA,Panamax,75000,Tanjung Bara to Paradip,28.24,Single Voyage,11,2021-06-23 to 2021-07-03,15549.29,Standard BAF with quarterly review,2240252.72
+2021-06-20,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,32.12,3 Months,11,2021-06-30 to 2021-07-10,16801.8,Standard BAF with quarterly review,1879671.78
+2021-06-27,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,21.65,1 Year,9,2021-07-07 to 2021-07-17,34532.4,Standard BAF with quarterly review,1684307.3
+2021-07-04,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,23.74,1 Year,11,2021-07-14 to 2021-07-24,21554.89,Standard BAF with quarterly review,4108043.25
+2021-07-11,COA,Supramax,55000,Bunbury to Visakhapatnam,31.59,Single Voyage,11,2021-07-21 to 2021-07-31,27637.36,Standard BAF with quarterly review,1796291.08
+2021-07-18,Time Charter,Capesize,170000,Newcastle to Dhamra,28.97,1 Year,5,2021-07-28 to 2021-08-07,21283.54,Standard BAF with quarterly review,5033961.05
+2021-07-25,Time Charter,Capesize,170000,Newcastle to Dhamra,29.27,1 Year,11,2021-08-04 to 2021-08-14,22674.08,Standard BAF with quarterly review,5114962.07
+2021-08-01,Voyage Charter,Supramax,55000,Muara Berau to Haldia,29.23,1 Year,5,2021-08-11 to 2021-08-21,24934.51,Standard BAF with quarterly review,1731243.02
+2021-08-08,Time Charter,Supramax,55000,Muara Berau to Haldia,15.29,1 Year,3,2021-08-18 to 2021-08-28,20022.35,Standard BAF with quarterly review,929252.89
+2021-08-15,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,13.0,6 Months,8,2021-08-25 to 2021-09-04,21202.65,Standard BAF with quarterly review,858124.47
+2021-08-22,Time Charter,Panamax,75000,South Africa to Gangavaram,17.62,Single Voyage,5,2021-09-01 to 2021-09-11,26023.86,Standard BAF with quarterly review,1396466.98
+2021-08-29,Voyage Charter,Capesize,170000,Richards Bay to Paradip,18.2,1 Year,7,2021-09-08 to 2021-09-18,32664.9,Standard BAF with quarterly review,3151450.47
+2021-09-05,Time Charter,Capesize,170000,Dampier to Paradip,33.36,1 Year,7,2021-09-15 to 2021-09-25,36764.11,Standard BAF with quarterly review,5804014.4
+2021-09-12,Time Charter,Capesize,170000,Richards Bay to Paradip,19.45,Single Voyage,6,2021-09-22 to 2021-10-02,36660.84,Standard BAF with quarterly review,3366224.62
+2021-09-19,Voyage Charter,Supramax,55000,Muara Berau to Haldia,21.54,Single Voyage,4,2021-09-29 to 2021-10-09,26967.79,Standard BAF with quarterly review,1259952.25
+2021-09-26,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,22.53,3 Months,2,2021-10-06 to 2021-10-16,25273.47,Standard BAF with quarterly review,1301350.57
+2021-10-03,Voyage Charter,Capesize,170000,Richards Bay to Paradip,28.32,1 Year,1,2021-10-13 to 2021-10-23,20461.45,Standard BAF with quarterly review,4933476.05
+2021-10-10,Voyage Charter,Supramax,55000,Muara Berau to Haldia,31.57,6 Months,2,2021-10-20 to 2021-10-30,15024.92,Standard BAF with quarterly review,1875918.16
+2021-10-17,Voyage Charter,Capesize,170000,Richards Bay to Paradip,17.02,1 Year,1,2021-10-27 to 2021-11-06,21228.47,Standard BAF with quarterly review,3020713.63
+2021-10-24,COA,Capesize,170000,Newcastle to Dhamra,19.33,6 Months,2,2021-11-03 to 2021-11-13,19869.24,Standard BAF with quarterly review,3426530.57
+2021-10-31,Time Charter,Capesize,170000,Dampier to Paradip,22.04,1 Year,6,2021-11-10 to 2021-11-20,17971.57,Standard BAF with quarterly review,3830131.5
+2021-11-07,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,21.71,3 Months,7,2021-11-17 to 2021-11-27,22955.44,Standard BAF with quarterly review,1310605.92
+2021-11-14,Time Charter,Capesize,170000,Newcastle to Dhamra,29.43,6 Months,3,2021-11-24 to 2021-12-04,28693.3,Standard BAF with quarterly review,5117808.89
+2021-11-21,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,27.22,6 Months,5,2021-12-01 to 2021-12-11,28611.11,Standard BAF with quarterly review,4735304.12
+2021-11-28,COA,Panamax,75000,South Africa to Gangavaram,19.84,6 Months,5,2021-12-08 to 2021-12-18,28066.8,Standard BAF with quarterly review,1540956.85
+2021-12-05,COA,Supramax,55000,Bunbury to Visakhapatnam,20.63,Single Voyage,3,2021-12-15 to 2021-12-25,22428.16,Standard BAF with quarterly review,1215881.04
+2021-12-12,COA,Supramax,55000,Bunbury to Visakhapatnam,31.52,6 Months,2,2021-12-22 to 2022-01-01,18421.74,Standard BAF with quarterly review,1836171.82
+2021-12-19,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,29.38,1 Year,11,2021-12-29 to 2022-01-08,31496.59,Standard BAF with quarterly review,2321147.23
+2021-12-26,COA,Supramax,55000,Bunbury to Visakhapatnam,14.99,Single Voyage,6,2022-01-05 to 2022-01-15,28153.22,Standard BAF with quarterly review,910046.49
+2022-01-02,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,23.65,3 Months,10,2022-01-12 to 2022-01-22,22353.64,Standard BAF with quarterly review,1877553.09
+2022-01-09,Voyage Charter,Panamax,75000,South Africa to Gangavaram,25.95,6 Months,10,2022-01-19 to 2022-01-29,17415.58,Standard BAF with quarterly review,2008398.69
+2022-01-16,COA,Panamax,75000,Tanjung Bara to Paradip,15.94,6 Months,5,2022-01-26 to 2022-02-05,21732.3,Standard BAF with quarterly review,1248375.41
+2022-01-23,Voyage Charter,Supramax,55000,Muara Berau to Haldia,14.75,1 Year,11,2022-02-02 to 2022-02-12,33234.98,Standard BAF with quarterly review,868570.28
+2022-01-30,COA,Capesize,170000,Richards Bay to Paradip,20.47,Single Voyage,8,2022-02-09 to 2022-02-19,37252.21,Standard BAF with quarterly review,3611185.92
+2022-02-06,Time Charter,Capesize,170000,Dampier to Paradip,20.51,6 Months,5,2022-02-16 to 2022-02-26,28226.35,Standard BAF with quarterly review,3628301.52
+2022-02-13,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,17.0,3 Months,9,2022-02-23 to 2022-03-05,36866.54,Standard BAF with quarterly review,3003593.23
+2022-02-20,COA,Supramax,55000,Muara Berau to Haldia,29.34,3 Months,5,2022-03-02 to 2022-03-12,27227.94,Standard BAF with quarterly review,1756532.86
+2022-02-27,COA,Supramax,55000,Bunbury to Visakhapatnam,30.01,Single Voyage,9,2022-03-09 to 2022-03-19,23169.58,Standard BAF with quarterly review,1793541.9
+2022-03-06,Voyage Charter,Supramax,55000,Muara Berau to Haldia,19.27,3 Months,6,2022-03-16 to 2022-03-26,26115.96,Standard BAF with quarterly review,1194353.77
+2022-03-13,COA,Supramax,55000,Muara Berau to Haldia,19.01,1 Year,10,2022-03-23 to 2022-04-02,17414.47,Standard BAF with quarterly review,1101000.36
+2022-03-20,Voyage Charter,Panamax,75000,South Africa to Gangavaram,25.18,1 Year,2,2022-03-30 to 2022-04-09,29525.45,Standard BAF with quarterly review,1988993.4
+2022-03-27,COA,Panamax,75000,Tanjung Bara to Paradip,27.2,3 Months,1,2022-04-06 to 2022-04-16,16999.12,Standard BAF with quarterly review,2109986.91
+2022-04-03,COA,Capesize,170000,Dampier to Paradip,21.82,1 Year,1,2022-04-13 to 2022-04-23,31701.76,Standard BAF with quarterly review,3766636.09
+2022-04-10,Time Charter,Capesize,170000,Richards Bay to Paradip,21.11,Single Voyage,6,2022-04-20 to 2022-04-30,17445.26,Standard BAF with quarterly review,3642691.91
+2022-04-17,Voyage Charter,Capesize,170000,Richards Bay to Paradip,19.54,1 Year,11,2022-04-27 to 2022-05-07,33042.45,Standard BAF with quarterly review,3416575.71
+2022-04-24,Voyage Charter,Capesize,170000,Newcastle to Dhamra,32.66,6 Months,3,2022-05-04 to 2022-05-14,26614.3,Standard BAF with quarterly review,5702064.61
+2022-05-01,COA,Capesize,170000,Richards Bay to Paradip,32.12,3 Months,4,2022-05-11 to 2022-05-21,16232.35,Standard BAF with quarterly review,5599386.46
+2022-05-08,Voyage Charter,Capesize,170000,Dampier to Paradip,31.06,Single Voyage,2,2022-05-18 to 2022-05-28,28533.02,Standard BAF with quarterly review,5414100.58
+2022-05-15,Voyage Charter,Panamax,75000,South Africa to Gangavaram,14.63,1 Year,4,2022-05-25 to 2022-06-04,37867.73,Standard BAF with quarterly review,1178394.57
+2022-05-22,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,25.03,6 Months,9,2022-06-01 to 2022-06-11,24829.38,Standard BAF with quarterly review,4320372.66
+2022-05-29,Time Charter,Panamax,75000,South Africa to Gangavaram,32.94,3 Months,4,2022-06-08 to 2022-06-18,18063.81,Standard BAF with quarterly review,2567613.75
+2022-06-05,COA,Capesize,170000,Richards Bay to Paradip,26.33,Single Voyage,10,2022-06-15 to 2022-06-25,18523.77,Standard BAF with quarterly review,4605520.64
+2022-06-12,Time Charter,Capesize,170000,Richards Bay to Paradip,20.06,Single Voyage,7,2022-06-22 to 2022-07-02,27498.79,Standard BAF with quarterly review,3476047.13
+2022-06-19,Time Charter,Capesize,170000,Richards Bay to Paradip,31.93,Single Voyage,1,2022-06-29 to 2022-07-09,37479.25,Standard BAF with quarterly review,5486463.61
+2022-06-26,Time Charter,Capesize,170000,Dampier to Paradip,33.18,1 Year,11,2022-07-06 to 2022-07-16,17703.42,Standard BAF with quarterly review,5742636.58
+2022-07-03,Time Charter,Capesize,170000,Newcastle to Dhamra,23.26,3 Months,2,2022-07-13 to 2022-07-23,28806.23,Standard BAF with quarterly review,4065592.85
+2022-07-10,Voyage Charter,Capesize,170000,Richards Bay to Paradip,33.88,1 Year,6,2022-07-20 to 2022-07-30,27600.22,Standard BAF with quarterly review,5883848.77
+2022-07-17,Voyage Charter,Capesize,170000,Newcastle to Dhamra,27.25,1 Year,11,2022-07-27 to 2022-08-06,20328.88,Standard BAF with quarterly review,4754625.51
+2022-07-24,Time Charter,Supramax,55000,Muara Berau to Haldia,20.38,Single Voyage,2,2022-08-03 to 2022-08-13,22424.82,Standard BAF with quarterly review,1182095.07
+2022-07-31,COA,Supramax,55000,Bunbury to Visakhapatnam,22.96,1 Year,6,2022-08-10 to 2022-08-20,19784.4,Standard BAF with quarterly review,1315414.27
+2022-08-07,Voyage Charter,Supramax,55000,Muara Berau to Haldia,25.56,3 Months,5,2022-08-17 to 2022-08-27,24053.29,Standard BAF with quarterly review,1533992.24
+2022-08-14,Time Charter,Panamax,75000,South Africa to Gangavaram,13.25,6 Months,3,2022-08-24 to 2022-09-03,31682.43,Standard BAF with quarterly review,1108648.1
+2022-08-21,COA,Supramax,55000,Bunbury to Visakhapatnam,16.93,3 Months,2,2022-08-31 to 2022-09-10,32853.33,Standard BAF with quarterly review,1023643.28
+2022-08-28,Time Charter,Capesize,170000,Newcastle to Dhamra,24.05,6 Months,8,2022-09-07 to 2022-09-17,16603.33,Standard BAF with quarterly review,4174584.09
+2022-09-04,COA,Capesize,170000,Gladstone to Visakhapatnam,25.22,1 Year,5,2022-09-14 to 2022-09-24,34525.4,Standard BAF with quarterly review,4384751.58
+2022-09-11,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,32.47,1 Year,8,2022-09-21 to 2022-10-01,21588.32,Standard BAF with quarterly review,1915500.37
+2022-09-18,Time Charter,Supramax,55000,Muara Berau to Haldia,13.62,Single Voyage,3,2022-09-28 to 2022-10-08,34615.23,Standard BAF with quarterly review,873421.12
+2022-09-25,COA,Supramax,55000,Bunbury to Visakhapatnam,19.55,3 Months,5,2022-10-05 to 2022-10-15,18474.93,Standard BAF with quarterly review,1146086.22
+2022-10-02,COA,Capesize,170000,Newcastle to Dhamra,15.1,3 Months,11,2022-10-12 to 2022-10-22,35514.34,Standard BAF with quarterly review,2707129.22
+2022-10-09,Time Charter,Capesize,170000,Dampier to Paradip,18.26,1 Year,6,2022-10-19 to 2022-10-29,26141.41,Standard BAF with quarterly review,3248898.25
+2022-10-16,COA,Supramax,55000,Muara Berau to Haldia,20.97,Single Voyage,3,2022-10-26 to 2022-11-05,36308.23,Standard BAF with quarterly review,1297921.32
+2022-10-23,Voyage Charter,Supramax,55000,Muara Berau to Haldia,20.55,6 Months,10,2022-11-02 to 2022-11-12,19823.83,Standard BAF with quarterly review,1258816.07
+2022-10-30,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,21.19,Single Voyage,2,2022-11-09 to 2022-11-19,16373.64,Standard BAF with quarterly review,1654464.71
+2022-11-06,COA,Capesize,170000,Newcastle to Dhamra,30.98,3 Months,6,2022-11-16 to 2022-11-26,15232.56,Standard BAF with quarterly review,5318907.68
+2022-11-13,Voyage Charter,Supramax,55000,Muara Berau to Haldia,21.98,Single Voyage,5,2022-11-23 to 2022-12-03,15434.78,Standard BAF with quarterly review,1341542.17
+2022-11-20,Voyage Charter,Capesize,170000,Richards Bay to Paradip,20.5,3 Months,6,2022-11-30 to 2022-12-10,21610.0,Standard BAF with quarterly review,3600982.09
+2022-11-27,Voyage Charter,Capesize,170000,Newcastle to Dhamra,30.77,1 Year,2,2022-12-07 to 2022-12-17,34836.23,Standard BAF with quarterly review,5371654.64
+2022-12-04,Time Charter,Panamax,75000,Tanjung Bara to Paradip,18.04,Single Voyage,1,2022-12-14 to 2022-12-24,37751.93,Standard BAF with quarterly review,1416079.22
+2022-12-11,Time Charter,Capesize,170000,Dampier to Paradip,31.68,3 Months,5,2022-12-21 to 2022-12-31,28008.17,Standard BAF with quarterly review,5521851.21
+2022-12-18,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,14.72,1 Year,6,2022-12-28 to 2023-01-07,37120.92,Standard BAF with quarterly review,2583431.48
+2022-12-25,Time Charter,Capesize,170000,Dampier to Paradip,30.93,1 Year,1,2023-01-04 to 2023-01-14,16696.41,Standard BAF with quarterly review,5339493.71
+2023-01-01,COA,Capesize,170000,Richards Bay to Paradip,26.32,6 Months,2,2023-01-11 to 2023-01-21,30377.8,Standard BAF with quarterly review,4620392.45
+2023-01-08,Time Charter,Capesize,170000,Richards Bay to Paradip,31.93,6 Months,8,2023-01-18 to 2023-01-28,34604.51,Standard BAF with quarterly review,5544961.11
+2023-01-15,Voyage Charter,Capesize,170000,Newcastle to Dhamra,26.79,Single Voyage,11,2023-01-25 to 2023-02-04,20761.37,Standard BAF with quarterly review,4700552.38
+2023-01-22,Time Charter,Capesize,170000,Newcastle to Dhamra,28.18,1 Year,2,2023-02-01 to 2023-02-11,21145.3,Standard BAF with quarterly review,4935366.64
+2023-01-29,COA,Panamax,75000,South Africa to Gangavaram,18.07,Single Voyage,11,2023-02-08 to 2023-02-18,37382.4,Standard BAF with quarterly review,1448727.84
+2023-02-05,COA,Supramax,55000,Bunbury to Visakhapatnam,30.14,1 Year,1,2023-02-15 to 2023-02-25,17739.16,Standard BAF with quarterly review,1751193.95
+2023-02-12,COA,Capesize,170000,Dampier to Paradip,20.36,6 Months,8,2023-02-22 to 2023-03-04,30700.84,Standard BAF with quarterly review,3527558.51
+2023-02-19,COA,Capesize,170000,Dampier to Paradip,18.06,Single Voyage,9,2023-03-01 to 2023-03-11,27447.82,Standard BAF with quarterly review,3187310.62
+2023-02-26,COA,Capesize,170000,Richards Bay to Paradip,20.11,Single Voyage,8,2023-03-08 to 2023-03-18,23835.85,Standard BAF with quarterly review,3568499.28
+2023-03-05,COA,Panamax,75000,Tanjung Bara to Paradip,14.38,3 Months,6,2023-03-15 to 2023-03-25,28153.53,Standard BAF with quarterly review,1144988.41
+2023-03-12,COA,Panamax,75000,South Africa to Gangavaram,28.42,6 Months,11,2023-03-22 to 2023-04-01,35174.74,Standard BAF with quarterly review,2208462.97
+2023-03-19,COA,Supramax,55000,Muara Berau to Haldia,21.76,3 Months,11,2023-03-29 to 2023-04-08,19199.64,Standard BAF with quarterly review,1285881.94
+2023-03-26,COA,Capesize,170000,Dampier to Paradip,26.94,Single Voyage,6,2023-04-05 to 2023-04-15,31821.65,Standard BAF with quarterly review,4629842.66
+2023-04-02,Voyage Charter,Capesize,170000,Dampier to Paradip,15.06,Single Voyage,2,2023-04-12 to 2023-04-22,29571.41,Standard BAF with quarterly review,2704029.0
+2023-04-09,Voyage Charter,Capesize,170000,Richards Bay to Paradip,15.25,3 Months,10,2023-04-19 to 2023-04-29,15242.19,Standard BAF with quarterly review,2721328.43
+2023-04-16,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,16.93,6 Months,6,2023-04-26 to 2023-05-06,25237.98,Standard BAF with quarterly review,1341332.06
+2023-04-23,COA,Supramax,55000,Bunbury to Visakhapatnam,30.1,6 Months,9,2023-05-03 to 2023-05-13,23919.07,Standard BAF with quarterly review,1736191.98
+2023-04-30,Voyage Charter,Capesize,170000,Dampier to Paradip,17.27,Single Voyage,11,2023-05-10 to 2023-05-20,16459.85,Standard BAF with quarterly review,3037491.74
+2023-05-07,Time Charter,Capesize,170000,Newcastle to Dhamra,22.2,Single Voyage,7,2023-05-17 to 2023-05-27,33180.25,Standard BAF with quarterly review,3896554.39
+2023-05-14,Voyage Charter,Panamax,75000,South Africa to Gangavaram,14.71,6 Months,4,2023-05-24 to 2023-06-03,32141.16,Standard BAF with quarterly review,1210665.28
+2023-05-21,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,13.18,Single Voyage,5,2023-05-31 to 2023-06-10,22313.13,Standard BAF with quarterly review,807544.32
+2023-05-28,Time Charter,Capesize,170000,Dampier to Paradip,23.0,3 Months,11,2023-06-07 to 2023-06-17,23085.99,Standard BAF with quarterly review,4036458.17
+2023-06-04,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,13.64,Single Voyage,7,2023-06-14 to 2023-06-24,35489.82,Standard BAF with quarterly review,2450022.53
+2023-06-11,COA,Panamax,75000,South Africa to Gangavaram,20.1,1 Year,2,2023-06-21 to 2023-07-01,32190.62,Standard BAF with quarterly review,1563973.17
+2023-06-18,COA,Capesize,170000,Newcastle to Dhamra,13.76,Single Voyage,7,2023-06-28 to 2023-07-08,25785.25,Standard BAF with quarterly review,2471647.1
+2023-06-25,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,23.08,1 Year,5,2023-07-05 to 2023-07-15,31021.86,Standard BAF with quarterly review,4005981.66
+2023-07-02,COA,Capesize,170000,Dampier to Paradip,21.6,3 Months,11,2023-07-12 to 2023-07-22,16863.28,Standard BAF with quarterly review,3779137.14
+2023-07-09,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,20.71,1 Year,1,2023-07-19 to 2023-07-29,26670.79,Standard BAF with quarterly review,1209705.52
+2023-07-16,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,29.47,1 Year,6,2023-07-26 to 2023-08-05,25935.07,Standard BAF with quarterly review,2319031.94
+2023-07-23,Voyage Charter,Capesize,170000,Dampier to Paradip,18.2,6 Months,4,2023-08-02 to 2023-08-12,15830.82,Standard BAF with quarterly review,3199509.65
+2023-07-30,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,30.33,Single Voyage,7,2023-08-09 to 2023-08-19,32132.75,Standard BAF with quarterly review,5227790.74
+2023-08-06,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,13.6,1 Year,10,2023-08-16 to 2023-08-26,21920.72,Standard BAF with quarterly review,2366075.27
+2023-08-13,COA,Capesize,170000,Richards Bay to Paradip,25.4,1 Year,10,2023-08-23 to 2023-09-02,30701.51,Standard BAF with quarterly review,4462445.67
+2023-08-20,Voyage Charter,Capesize,170000,Richards Bay to Paradip,29.6,Single Voyage,2,2023-08-30 to 2023-09-09,24956.48,Standard BAF with quarterly review,5112090.37
+2023-08-27,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,14.96,Single Voyage,2,2023-09-06 to 2023-09-16,18893.37,Standard BAF with quarterly review,2604666.52
+2023-09-03,COA,Capesize,170000,Newcastle to Dhamra,20.18,3 Months,1,2023-09-13 to 2023-09-23,30008.25,Standard BAF with quarterly review,3548827.44
+2023-09-10,COA,Supramax,55000,Muara Berau to Haldia,14.97,3 Months,3,2023-09-20 to 2023-09-30,22646.26,Standard BAF with quarterly review,966689.03
+2023-09-17,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,30.52,Single Voyage,2,2023-09-27 to 2023-10-07,31441.62,Standard BAF with quarterly review,2377602.6
+2023-09-24,Voyage Charter,Supramax,55000,Muara Berau to Haldia,31.89,6 Months,8,2023-10-04 to 2023-10-14,24597.7,Standard BAF with quarterly review,1865288.12
+2023-10-01,Voyage Charter,Capesize,170000,Dampier to Paradip,17.47,Single Voyage,1,2023-10-11 to 2023-10-21,20825.14,Standard BAF with quarterly review,3107452.59
+2023-10-08,COA,Capesize,170000,Gladstone to Visakhapatnam,33.14,1 Year,9,2023-10-18 to 2023-10-28,23901.9,Standard BAF with quarterly review,5737349.01
+2023-10-15,Time Charter,Capesize,170000,Newcastle to Dhamra,21.18,1 Year,2,2023-10-25 to 2023-11-04,36385.58,Standard BAF with quarterly review,3701696.49
+2023-10-22,Time Charter,Capesize,170000,Gladstone to Visakhapatnam,21.64,Single Voyage,4,2023-11-01 to 2023-11-11,32867.64,Standard BAF with quarterly review,3796526.38
+2023-10-29,Time Charter,Panamax,75000,South Africa to Gangavaram,28.83,6 Months,5,2023-11-08 to 2023-11-18,34910.93,Standard BAF with quarterly review,2255131.81
+2023-11-05,Voyage Charter,Panamax,75000,South Africa to Gangavaram,14.69,6 Months,5,2023-11-15 to 2023-11-25,35004.13,Standard BAF with quarterly review,1181261.26
+2023-11-12,COA,Capesize,170000,Gladstone to Visakhapatnam,21.74,3 Months,9,2023-11-22 to 2023-12-02,26523.7,Standard BAF with quarterly review,3756674.55
+2023-11-19,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,15.98,Single Voyage,5,2023-11-29 to 2023-12-09,33490.99,Standard BAF with quarterly review,1009407.6
+2023-11-26,COA,Supramax,55000,Muara Berau to Haldia,21.45,Single Voyage,4,2023-12-06 to 2023-12-16,28767.88,Standard BAF with quarterly review,1281928.69
+2023-12-03,COA,Capesize,170000,Dampier to Paradip,33.85,3 Months,8,2023-12-13 to 2023-12-23,36575.19,Standard BAF with quarterly review,5842930.29
+2023-12-10,COA,Panamax,75000,South Africa to Gangavaram,27.6,1 Year,8,2023-12-20 to 2023-12-30,15017.8,Standard BAF with quarterly review,2120233.64
+2023-12-17,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,24.68,6 Months,2,2023-12-27 to 2024-01-06,30913.6,Standard BAF with quarterly review,1455750.36
+2023-12-24,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,31.7,1 Year,1,2024-01-03 to 2024-01-13,35863.25,Standard BAF with quarterly review,1838562.43
+2023-12-31,Voyage Charter,Panamax,75000,South Africa to Gangavaram,22.09,1 Year,5,2024-01-10 to 2024-01-20,18779.05,Standard BAF with quarterly review,1761880.31
+2024-01-07,Time Charter,Capesize,170000,Newcastle to Dhamra,33.44,Single Voyage,2,2024-01-17 to 2024-01-27,35631.67,Standard BAF with quarterly review,5736286.27
+2024-01-14,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,15.58,6 Months,5,2024-01-24 to 2024-02-03,28039.89,Standard BAF with quarterly review,943906.25
+2024-01-21,Time Charter,Capesize,170000,Dampier to Paradip,32.83,1 Year,7,2024-01-31 to 2024-02-10,20831.31,Standard BAF with quarterly review,5692298.64
+2024-01-28,Time Charter,Panamax,75000,Tanjung Bara to Paradip,23.21,6 Months,9,2024-02-07 to 2024-02-17,19657.0,Standard BAF with quarterly review,1840219.44
+2024-02-04,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,12.85,3 Months,5,2024-02-14 to 2024-02-24,34735.28,Standard BAF with quarterly review,829495.3
+2024-02-11,COA,Panamax,75000,Tanjung Bara to Paradip,15.08,Single Voyage,2,2024-02-21 to 2024-03-02,30150.79,Standard BAF with quarterly review,1208701.1
+2024-02-18,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,27.7,3 Months,2,2024-02-28 to 2024-03-09,19843.64,Standard BAF with quarterly review,1618853.05
+2024-02-25,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,26.66,6 Months,2,2024-03-06 to 2024-03-16,23511.84,Standard BAF with quarterly review,4664339.38
+2024-03-03,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,14.61,6 Months,4,2024-03-13 to 2024-03-23,32967.59,Standard BAF with quarterly review,895588.82
+2024-03-10,Time Charter,Panamax,75000,South Africa to Gangavaram,14.27,6 Months,6,2024-03-20 to 2024-03-30,23605.89,Standard BAF with quarterly review,1215280.84
+2024-03-17,COA,Capesize,170000,Gladstone to Visakhapatnam,24.29,3 Months,6,2024-03-27 to 2024-04-06,22383.66,Standard BAF with quarterly review,4219860.14
+2024-03-24,COA,Capesize,170000,Richards Bay to Paradip,29.2,Single Voyage,10,2024-04-03 to 2024-04-13,20265.94,Standard BAF with quarterly review,5038646.41
+2024-03-31,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,27.15,6 Months,8,2024-04-10 to 2024-04-20,34247.69,Standard BAF with quarterly review,4680302.55
+2024-04-07,COA,Supramax,55000,Muara Berau to Haldia,29.41,6 Months,11,2024-04-17 to 2024-04-27,23185.9,Standard BAF with quarterly review,1730872.28
+2024-04-14,COA,Panamax,75000,South Africa to Gangavaram,20.08,6 Months,8,2024-04-24 to 2024-05-04,27226.05,Standard BAF with quarterly review,1617140.02
+2024-04-21,Time Charter,Capesize,170000,Dampier to Paradip,24.96,6 Months,11,2024-05-01 to 2024-05-11,27423.06,Standard BAF with quarterly review,4331842.62
+2024-04-28,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,30.51,1 Year,9,2024-05-08 to 2024-05-18,21873.95,Standard BAF with quarterly review,1750134.22
+2024-05-05,COA,Capesize,170000,Newcastle to Dhamra,19.08,1 Year,3,2024-05-15 to 2024-05-25,19990.69,Standard BAF with quarterly review,3312132.98
+2024-05-12,Voyage Charter,Capesize,170000,Richards Bay to Paradip,13.8,Single Voyage,11,2024-05-22 to 2024-06-01,23557.71,Standard BAF with quarterly review,2402326.37
+2024-05-19,Voyage Charter,Capesize,170000,Richards Bay to Paradip,31.4,Single Voyage,6,2024-05-29 to 2024-06-08,31816.27,Standard BAF with quarterly review,5389598.78
+2024-05-26,Time Charter,Capesize,170000,Dampier to Paradip,33.69,6 Months,4,2024-06-05 to 2024-06-15,19977.83,Standard BAF with quarterly review,5799637.19
+2024-06-02,Voyage Charter,Capesize,170000,Dampier to Paradip,27.68,6 Months,9,2024-06-12 to 2024-06-22,28405.54,Standard BAF with quarterly review,4845674.62
+2024-06-09,Time Charter,Panamax,75000,Tanjung Bara to Paradip,16.91,Single Voyage,6,2024-06-19 to 2024-06-29,28195.9,Standard BAF with quarterly review,1332811.91
+2024-06-16,Voyage Charter,Capesize,170000,Newcastle to Dhamra,31.23,6 Months,3,2024-06-26 to 2024-07-06,25799.05,Standard BAF with quarterly review,5401576.87
+2024-06-23,COA,Capesize,170000,Richards Bay to Paradip,32.11,Single Voyage,11,2024-07-03 to 2024-07-13,37931.9,Standard BAF with quarterly review,5566690.98
+2024-06-30,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,33.11,3 Months,3,2024-07-10 to 2024-07-20,34623.26,Standard BAF with quarterly review,2533731.45
+2024-07-07,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,18.57,3 Months,3,2024-07-17 to 2024-07-27,19007.24,Standard BAF with quarterly review,1484592.0
+2024-07-14,COA,Capesize,170000,Dampier to Paradip,29.76,3 Months,5,2024-07-24 to 2024-08-03,18859.86,Standard BAF with quarterly review,5112013.97
+2024-07-21,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,16.22,3 Months,9,2024-07-31 to 2024-08-10,31283.35,Standard BAF with quarterly review,2852540.18
+2024-07-28,Voyage Charter,Capesize,170000,Dampier to Paradip,20.19,Single Voyage,2,2024-08-07 to 2024-08-17,28969.89,Standard BAF with quarterly review,3567903.81
+2024-08-04,Voyage Charter,Supramax,55000,Muara Berau to Haldia,28.51,6 Months,3,2024-08-14 to 2024-08-24,21733.08,Standard BAF with quarterly review,1643098.88
+2024-08-11,Time Charter,Capesize,170000,Dampier to Paradip,28.56,Single Voyage,4,2024-08-21 to 2024-08-31,21294.2,Standard BAF with quarterly review,4920985.12
+2024-08-18,Voyage Charter,Capesize,170000,Dampier to Paradip,24.05,Single Voyage,4,2024-08-28 to 2024-09-07,35266.92,Standard BAF with quarterly review,4226925.45
+2024-08-25,Voyage Charter,Supramax,55000,Muara Berau to Haldia,13.84,3 Months,6,2024-09-04 to 2024-09-14,33873.74,Standard BAF with quarterly review,836760.75
+2024-09-01,Time Charter,Capesize,170000,Richards Bay to Paradip,30.24,6 Months,7,2024-09-11 to 2024-09-21,28103.23,Standard BAF with quarterly review,5221071.9
+2024-09-08,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,32.84,1 Year,3,2024-09-18 to 2024-09-28,31219.97,Standard BAF with quarterly review,1930199.42
+2024-09-15,COA,Capesize,170000,Gladstone to Visakhapatnam,25.32,1 Year,5,2024-09-25 to 2024-10-05,36187.98,Standard BAF with quarterly review,4425766.46
+2024-09-22,Time Charter,Capesize,170000,Newcastle to Dhamra,28.68,6 Months,5,2024-10-02 to 2024-10-12,30571.87,Standard BAF with quarterly review,4949621.36
+2024-09-29,Time Charter,Panamax,75000,Tanjung Bara to Paradip,32.85,1 Year,9,2024-10-09 to 2024-10-19,17906.41,Standard BAF with quarterly review,2591157.31
+2024-10-06,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,22.21,1 Year,10,2024-10-16 to 2024-10-26,26879.46,Standard BAF with quarterly review,1804950.84
+2024-10-13,COA,Capesize,170000,Gladstone to Visakhapatnam,31.25,1 Year,11,2024-10-23 to 2024-11-02,37101.84,Standard BAF with quarterly review,5398817.07
+2024-10-20,COA,Capesize,170000,Richards Bay to Paradip,23.98,Single Voyage,7,2024-10-30 to 2024-11-09,23631.32,Standard BAF with quarterly review,4179330.54
+2024-10-27,COA,Panamax,75000,South Africa to Gangavaram,23.62,Single Voyage,4,2024-11-06 to 2024-11-16,33315.77,Standard BAF with quarterly review,1830911.26
+2024-11-03,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,29.51,1 Year,11,2024-11-13 to 2024-11-23,36639.09,Standard BAF with quarterly review,2341518.14
+2024-11-10,COA,Panamax,75000,Tanjung Bara to Paradip,27.64,6 Months,9,2024-11-20 to 2024-11-30,27918.97,Standard BAF with quarterly review,2125588.96
+2024-11-17,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,31.27,Single Voyage,11,2024-11-27 to 2024-12-07,26252.44,Standard BAF with quarterly review,2473581.5
+2024-11-24,Time Charter,Panamax,75000,South Africa to Gangavaram,16.77,1 Year,9,2024-12-04 to 2024-12-14,15381.56,Standard BAF with quarterly review,1386980.88
+2024-12-01,Time Charter,Supramax,55000,Muara Berau to Haldia,16.27,1 Year,1,2024-12-11 to 2024-12-21,16723.89,Standard BAF with quarterly review,973202.54
+2024-12-08,COA,Supramax,55000,Muara Berau to Haldia,14.73,1 Year,9,2024-12-18 to 2024-12-28,22616.84,Standard BAF with quarterly review,909543.56
+2024-12-15,Time Charter,Capesize,170000,Newcastle to Dhamra,19.22,3 Months,3,2024-12-25 to 2025-01-04,16895.51,Standard BAF with quarterly review,3378655.96
+2024-12-22,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,28.02,1 Year,11,2025-01-01 to 2025-01-11,27798.85,Standard BAF with quarterly review,1644823.77
+2024-12-29,Voyage Charter,Supramax,55000,Muara Berau to Haldia,26.11,1 Year,8,2025-01-08 to 2025-01-18,36918.77,Standard BAF with quarterly review,1525425.81
+2025-01-05,Voyage Charter,Supramax,55000,Muara Berau to Haldia,28.17,3 Months,5,2025-01-15 to 2025-01-25,31995.54,Standard BAF with quarterly review,1636699.78
+2025-01-12,Time Charter,Capesize,170000,Dampier to Paradip,14.82,3 Months,3,2025-01-22 to 2025-02-01,23623.7,Standard BAF with quarterly review,2624979.6
+2025-01-19,Time Charter,Capesize,170000,Richards Bay to Paradip,16.28,Single Voyage,11,2025-01-29 to 2025-02-08,32066.35,Standard BAF with quarterly review,2915529.05
+2025-01-26,COA,Capesize,170000,Gladstone to Visakhapatnam,16.85,Single Voyage,4,2025-02-05 to 2025-02-15,31817.39,Standard BAF with quarterly review,2922187.37
+2025-02-02,COA,Capesize,170000,Gladstone to Visakhapatnam,32.02,6 Months,5,2025-02-12 to 2025-02-22,20589.16,Standard BAF with quarterly review,5497963.49
+2025-02-09,COA,Capesize,170000,Dampier to Paradip,33.86,3 Months,9,2025-02-19 to 2025-03-01,20824.82,Standard BAF with quarterly review,5860123.37
+2025-02-16,COA,Panamax,75000,South Africa to Gangavaram,26.65,6 Months,2,2025-02-26 to 2025-03-08,34336.19,Standard BAF with quarterly review,2136054.56
+2025-02-23,COA,Panamax,75000,South Africa to Gangavaram,17.48,1 Year,6,2025-03-05 to 2025-03-15,27684.63,Standard BAF with quarterly review,1457580.78
+2025-03-02,Voyage Charter,Panamax,75000,South Africa to Gangavaram,30.49,3 Months,2,2025-03-12 to 2025-03-22,16545.6,Standard BAF with quarterly review,2351001.16
+2025-03-09,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,31.1,Single Voyage,10,2025-03-19 to 2025-03-29,37130.09,Standard BAF with quarterly review,2469207.28
+2025-03-16,Time Charter,Panamax,75000,Tanjung Bara to Paradip,26.28,Single Voyage,5,2025-03-26 to 2025-04-05,36134.15,Standard BAF with quarterly review,2040198.09
+2025-03-23,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,26.02,1 Year,1,2025-04-02 to 2025-04-12,32530.68,Standard BAF with quarterly review,4494598.7
+2025-03-30,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,30.86,1 Year,6,2025-04-09 to 2025-04-19,18150.29,Standard BAF with quarterly review,5351890.01
+2025-04-06,Time Charter,Panamax,75000,Tanjung Bara to Paradip,14.18,3 Months,2,2025-04-16 to 2025-04-26,26484.93,Standard BAF with quarterly review,1176337.13
+2025-04-13,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,33.28,3 Months,2,2025-04-23 to 2025-05-03,18629.13,Standard BAF with quarterly review,5728089.36
+2025-04-20,Voyage Charter,Capesize,170000,Dampier to Paradip,31.96,3 Months,5,2025-04-30 to 2025-05-10,21323.88,Standard BAF with quarterly review,5574785.21
+2025-04-27,Voyage Charter,Capesize,170000,Newcastle to Dhamra,26.36,1 Year,11,2025-05-07 to 2025-05-17,25542.98,Standard BAF with quarterly review,4624957.97
+2025-05-04,Voyage Charter,Capesize,170000,Gladstone to Visakhapatnam,20.85,3 Months,8,2025-05-14 to 2025-05-24,17454.96,Standard BAF with quarterly review,3656428.61
+2025-05-11,COA,Supramax,55000,Muara Berau to Haldia,17.3,3 Months,7,2025-05-21 to 2025-05-31,36966.93,Standard BAF with quarterly review,1049064.16
+2025-05-18,COA,Capesize,170000,Newcastle to Dhamra,25.16,6 Months,8,2025-05-28 to 2025-06-07,36285.98,Standard BAF with quarterly review,4422356.45
+2025-05-25,Time Charter,Capesize,170000,Richards Bay to Paradip,22.25,1 Year,2,2025-06-04 to 2025-06-14,15942.44,Standard BAF with quarterly review,3907358.41
+2025-06-01,Voyage Charter,Capesize,170000,Newcastle to Dhamra,31.52,1 Year,3,2025-06-11 to 2025-06-21,30809.7,Standard BAF with quarterly review,5425611.77
+2025-06-08,Time Charter,Panamax,75000,South Africa to Gangavaram,15.5,1 Year,11,2025-06-18 to 2025-06-28,31157.03,Standard BAF with quarterly review,1263543.44
+2025-06-15,Time Charter,Capesize,170000,Dampier to Paradip,14.83,Single Voyage,8,2025-06-25 to 2025-07-05,27866.64,Standard BAF with quarterly review,2591880.95
+2025-06-22,Voyage Charter,Panamax,75000,Tanjung Bara to Paradip,25.95,Single Voyage,11,2025-07-02 to 2025-07-12,22315.44,Standard BAF with quarterly review,2038241.43
+2025-06-29,COA,Capesize,170000,Dampier to Paradip,28.64,6 Months,3,2025-07-09 to 2025-07-19,31721.29,Standard BAF with quarterly review,5009454.1
+2025-07-06,Time Charter,Panamax,75000,Tanjung Bara to Paradip,30.11,Single Voyage,10,2025-07-16 to 2025-07-26,28552.56,Standard BAF with quarterly review,2309153.43
+2025-07-13,COA,Supramax,55000,Muara Berau to Haldia,20.49,Single Voyage,8,2025-07-23 to 2025-08-02,30524.61,Standard BAF with quarterly review,1189890.13
+2025-07-20,Time Charter,Supramax,55000,Bunbury to Visakhapatnam,29.57,1 Year,10,2025-07-30 to 2025-08-09,15447.36,Standard BAF with quarterly review,1694118.66
+2025-07-27,Voyage Charter,Supramax,55000,Muara Berau to Haldia,20.93,6 Months,6,2025-08-06 to 2025-08-16,19958.76,Standard BAF with quarterly review,1262705.85
+2025-08-03,Time Charter,Capesize,170000,Newcastle to Dhamra,20.43,Single Voyage,9,2025-08-13 to 2025-08-23,35825.08,Standard BAF with quarterly review,3580107.77
+2025-08-10,Time Charter,Panamax,75000,Tanjung Bara to Paradip,19.91,3 Months,1,2025-08-20 to 2025-08-30,33567.34,Standard BAF with quarterly review,1628676.53
+2025-08-17,Time Charter,Capesize,170000,Richards Bay to Paradip,16.54,6 Months,6,2025-08-27 to 2025-09-06,29066.64,Standard BAF with quarterly review,2900778.51
+2025-08-24,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,12.84,Single Voyage,1,2025-09-03 to 2025-09-13,16996.55,Standard BAF with quarterly review,764247.61
+2025-08-31,Voyage Charter,Capesize,170000,Newcastle to Dhamra,14.67,6 Months,7,2025-09-10 to 2025-09-20,23994.3,Standard BAF with quarterly review,2574613.29
+2025-09-07,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,23.01,1 Year,3,2025-09-17 to 2025-09-27,31136.64,Standard BAF with quarterly review,1321655.81
+2025-09-14,Time Charter,Capesize,170000,Richards Bay to Paradip,27.04,1 Year,11,2025-09-24 to 2025-10-04,34342.96,Standard BAF with quarterly review,4711040.24
+2025-09-21,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,19.34,6 Months,8,2025-10-01 to 2025-10-11,31370.27,Standard BAF with quarterly review,1165057.99
+2025-09-28,COA,Panamax,75000,Tanjung Bara to Paradip,20.49,3 Months,9,2025-10-08 to 2025-10-18,26396.34,Standard BAF with quarterly review,1597986.74
+2025-10-05,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,33.72,1 Year,7,2025-10-15 to 2025-10-25,37269.41,Standard BAF with quarterly review,1917175.83
+2025-10-12,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,32.99,3 Months,8,2025-10-22 to 2025-11-01,28795.64,Standard BAF with quarterly review,1889579.26
+2025-10-19,Time Charter,Supramax,55000,Muara Berau to Haldia,27.22,6 Months,1,2025-10-29 to 2025-11-08,19465.85,Standard BAF with quarterly review,1601900.87
+2025-10-26,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,33.23,1 Year,7,2025-11-05 to 2025-11-15,15779.34,Standard BAF with quarterly review,1942249.77
+2025-11-02,COA,Panamax,75000,Tanjung Bara to Paradip,20.1,6 Months,7,2025-11-12 to 2025-11-22,17090.63,Standard BAF with quarterly review,1565547.33
+2025-11-09,Time Charter,Capesize,170000,Newcastle to Dhamra,16.05,6 Months,8,2025-11-19 to 2025-11-29,20398.79,Standard BAF with quarterly review,2830555.06
+2025-11-16,COA,Supramax,55000,Bunbury to Visakhapatnam,19.1,Single Voyage,11,2025-11-26 to 2025-12-06,33800.29,Standard BAF with quarterly review,1128539.2
+2025-11-23,Voyage Charter,Supramax,55000,Bunbury to Visakhapatnam,15.35,3 Months,6,2025-12-03 to 2025-12-13,31992.95,Standard BAF with quarterly review,906168.14
+2025-11-30,COA,Panamax,75000,Tanjung Bara to Paradip,17.87,Single Voyage,9,2025-12-10 to 2025-12-20,29526.9,Standard BAF with quarterly review,1397552.02
+2025-12-07,COA,Supramax,55000,Bunbury to Visakhapatnam,13.19,1 Year,10,2025-12-17 to 2025-12-27,25347.49,Standard BAF with quarterly review,846749.56
+2025-12-14,COA,Capesize,170000,Gladstone to Visakhapatnam,23.78,Single Voyage,8,2025-12-24 to 2026-01-03,19243.24,Standard BAF with quarterly review,4180652.8
+2025-12-21,Voyage Charter,Supramax,55000,Muara Berau to Haldia,27.41,Single Voyage,10,2025-12-31 to 2026-01-10,37789.24,Standard BAF with quarterly review,1617530.81
+2025-12-28,COA,Supramax,55000,Bunbury to Visakhapatnam,32.43,Single Voyage,6,2026-01-07 to 2026-01-17,33685.16,Standard BAF with quarterly review,1931804.77

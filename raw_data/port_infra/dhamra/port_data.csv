@@ -1,0 +1,2 @@
+port_id,port_name,country,max_loa,max_beam,max_draft,channel_depth,max_dwt,berth_length,cargo_handling_rate,cargo_equipment,tidal_restrictions,daylight_restrictions,pilotage_restrictions,weather_restrictions,avg_loading_time,avg_discharge_time
+4,Dhamra,India,300.0,48.0,17.5,19.0,180000,1800.0,75000.0,"Adani deep-draft mechanized unloaders, high speed stockyard reclaimer",Tidal assistance available for draft up to 18.0m,Night navigation permitted with lighted buoys,Compulsory pilotage,"Monsoon squalls, cyclone contingency protocols",36.0,44.0

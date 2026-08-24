@@ -1,0 +1,15 @@
+date,location,cyclone_name,wind_speed,wave_height,rainfall,port_closure
+2015-07-30,Bay of Bengal,Komen,75.0,4.5,180.0,1
+2016-12-12,Bay of Bengal,Vardah,130.0,6.2,250.0,1
+2017-11-30,Arabian Sea,Ockhi,155.0,7.0,310.0,1
+2018-10-11,Bay of Bengal,Titli,150.0,6.8,280.0,1
+2019-05-03,Bay of Bengal (Odisha),Fani,215.0,9.5,420.0,1
+2020-05-20,Bay of Bengal (West Bengal/Odisha),Amphan,240.0,10.5,450.0,1
+2021-05-26,Bay of Bengal (Odisha/Haldia),Yaas,140.0,6.5,290.0,1
+2021-09-26,Bay of Bengal (Andhra/Odisha),Gulab,95.0,5.0,210.0,1
+2022-05-11,Bay of Bengal (Andhra),Asani,120.0,5.8,240.0,1
+2023-05-14,Bay of Bengal,Mocha,215.0,9.0,380.0,1
+2023-06-15,Arabian Sea (Gujarat),Biparjoy,165.0,7.5,340.0,1
+2023-12-04,Bay of Bengal (Andhra/Tamil Nadu),Michaung,110.0,5.5,390.0,1
+2024-05-26,Bay of Bengal (West Bengal),Remal,110.0,5.2,270.0,1
+2024-10-24,Bay of Bengal (Odisha),Dana,120.0,6.0,300.0,1

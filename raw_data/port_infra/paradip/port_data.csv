@@ -1,0 +1,2 @@
+port_id,port_name,country,max_loa,max_beam,max_draft,channel_depth,max_dwt,berth_length,cargo_handling_rate,cargo_equipment,tidal_restrictions,daylight_restrictions,pilotage_restrictions,weather_restrictions,avg_loading_time,avg_discharge_time
+1,Paradip,India,300.0,48.0,16.0,17.5,180000,3500.0,65000.0,"Mechanized coal handling plant, stacker-reclaimers, mobile harbor cranes","Semi-diurnal tide, range 1.0m to 2.8m",Night navigation allowed for vessels up to 260m LOA,Compulsory pilotage from fairway buoy,Cyclone prone during Oct-Dec; monsoonal swells Jun-Aug,42.0,56.0

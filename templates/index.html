@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIH 26006 | AI Freight Intelligence Platform — Ministry of Steel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap');
+
+        :root {
+            --void: #020817;
+            --navy-900: #060f28;
+            --navy-800: #0a1835;
+            --navy-700: #0f2348;
+            --navy-600: #1a3360;
+            --cyan: #06b6d4;
+            --emerald: #10b981;
+            --purple: #8b5cf6;
+            --amber: #f59e0b;
+            --rose: #f43f5e;
+            --indigo: #6366f1;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background: var(--void);
+            font-family: 'Inter', sans-serif;
+            color: #e2e8f0;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        code, .mono { font-family: 'JetBrains Mono', monospace; }
+
+        ::-webkit-scrollbar { width: 5px; height: 5px; }
+        ::-webkit-scrollbar-track { background: #020817; }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #06b6d4, #8b5cf6); border-radius: 4px; }
+
+        /* ── 3-D Ocean Canvas ── */
+        #canvas3d {
+            position: fixed; inset: 0; z-index: 0;
+            pointer-events: none;
+            opacity: .35;
+        }
+
+        /* ── Glass Card ── */
+        .glass {
+            background: rgba(10, 24, 53, 0.72);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+            border: 1px solid rgba(6,182,212,.18);
+            border-radius: 20px;
+            transition: transform .35s cubic-bezier(.175,.885,.32,1.275), box-shadow .35s ease, border-color .3s ease;
+        }
+        .glass:hover {
+            transform: translateY(-5px) rotateX(1.5deg);
+            border-color: rgba(6,182,212,.5);
+            box-shadow: 0 24px 60px -12px rgba(6,182,212,.25), 0 0 40px rgba(6,182,212,.08);
+        }
+        .glass-flat {
+            background: rgba(10, 24, 53, 0.60);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(6,182,212,.12);
+            border-radius: 16px;
+        }
+
+        /* ── Neon Glow Text ── */
+        .glow-cyan { text-shadow: 0 0 18px rgba(6,182,212,.7); }
+        .glow-emerald { text-shadow: 0 0 18px rgba(16,185,129,.7); }
+        .glow-purple { text-shadow: 0 0 18px rgba(139,92,246,.7); }
+        .glow-amber { text-shadow: 0 0 18px rgba(245,158,11,.7); }
+        .glow-rose { text-shadow: 0 0 18px rgba(244,63,94,.7); }
+
+        /* ── Gradient Text ── */
+        .grad-cyan-purple { background: linear-gradient(135deg, #06b6d4, #8b5cf6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .grad-emerald-cyan { background: linear-gradient(135deg, #10b981, #06b6d4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .grad-amber-rose   { background: linear-gradient(135deg, #f59e0b, #f43f5e); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        /* ── Neon Borders ── */
+        .border-neon-cyan   { border-color: rgba(6,182,212,.5)  !important; box-shadow: 0 0 18px rgba(6,182,212,.2); }
+        .border-neon-emerald{ border-color: rgba(16,185,129,.5) !important; box-shadow: 0 0 18px rgba(16,185,129,.2); }
+        .border-neon-purple { border-color: rgba(139,92,246,.5) !important; box-shadow: 0 0 18px rgba(139,92,246,.2); }
+        .border-neon-amber  { border-color: rgba(245,158,11,.5) !important; box-shadow: 0 0 18px rgba(245,158,11,.2); }
+        .border-neon-rose   { border-color: rgba(244,63,94,.5)  !important; box-shadow: 0 0 18px rgba(244,63,94,.2); }
+
+        /* ── Hero gradient bg ── */
+        .hero-bg {
+            background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(6,182,212,.15) 0%, transparent 60%),
+                        radial-gradient(ellipse 50% 60% at 90% 50%, rgba(139,92,246,.10) 0%, transparent 60%),
+                        var(--void);
+        }
+
+        /* ── Pulsing dot ── */
+        @keyframes ping-slow { 75%,100%{transform:scale(2);opacity:0} }
+        .ping-slow { animation: ping-slow 2s cubic-bezier(0,0,.2,1) infinite; }
+
+        /* ── Float animation ── */
+        @keyframes floatY { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+        .float { animation: floatY 5s ease-in-out infinite; }
+
+        /* ── Shimmer effect ── */
+        @keyframes shimmer { 0%{background-position:-200%} 100%{background-position:200%} }
+        .shimmer {
+            background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,.05) 50%, transparent 100%);
+            background-size: 200% 100%;
+            animation: shimmer 3s linear infinite;
+        }
+
+        /* ── Tabs ── */
+        .tab-btn { transition: all .25s ease; cursor: pointer; }
+        .tab-btn.active {
+            background: linear-gradient(135deg, rgba(6,182,212,.18), rgba(139,92,246,.18));
+            border-bottom: 2px solid #06b6d4;
+            color: #06b6d4;
+        }
+        .tab-btn:not(.active):hover { color: #94a3b8; background: rgba(6,182,212,.05); }
+
+        /* ── Neon Button ── */
+        .btn-neon {
+            background: linear-gradient(135deg, #06b6d4 0%, #6366f1 50%, #8b5cf6 100%);
+            box-shadow: 0 0 30px rgba(6,182,212,.3), 0 4px 20px rgba(0,0,0,.5);
+            transition: all .3s ease;
+        }
+        .btn-neon:hover {
+            box-shadow: 0 0 50px rgba(6,182,212,.5), 0 8px 30px rgba(0,0,0,.5);
+            transform: translateY(-2px) scale(1.02);
+        }
+        .btn-neon:active { transform: scale(.97); }
+
+        /* ── KPI Card ── */
+        .kpi-card {
+            position: relative; overflow: hidden;
+        }
+        .kpi-card::before {
+            content: ''; position: absolute;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
+            background: radial-gradient(circle at center, rgba(6,182,212,.06), transparent 70%);
+            pointer-events: none;
+        }
+
+        /* ── Input / Select ── */
+        select, input[type=number] {
+            background: rgba(6,15,40,.9);
+            border: 1px solid rgba(6,182,212,.2);
+            border-radius: 12px;
+            color: #e2e8f0;
+            outline: none;
+            transition: border-color .2s, box-shadow .2s;
+        }
+        select:focus, input[type=number]:focus {
+            border-color: rgba(6,182,212,.6);
+            box-shadow: 0 0 12px rgba(6,182,212,.2);
+        }
+        input[type=range] { accent-color: #06b6d4; cursor: pointer; }
+
+        /* ── Scrollable sections ── */
+        .scroll-y { overflow-y: auto; }
+        .scroll-x { overflow-x: auto; }
+    </style>
+</head>
+<body>
+
+<!-- ═══════════════ 3-D OCEAN ═══════════════ -->
+<canvas id="canvas3d"></canvas>
+
+<!-- ═══════════════ TOPBAR ═══════════════ -->
+<header class="sticky top-0 z-50 border-b border-white/5 bg-[#060f28cc] backdrop-blur-2xl px-6 py-3">
+    <div class="max-w-8xl mx-auto flex flex-wrap items-center justify-between gap-4">
+
+        <div class="flex items-center gap-4">
+            <!-- Logo icon -->
+            <div class="float relative w-14 h-14 flex-shrink-0">
+                <div class="absolute inset-0 rounded-2xl bg-gradient-to-tr from-cyan-500 via-indigo-600 to-purple-600 opacity-80 blur-sm"></div>
+                <div class="relative w-14 h-14 rounded-2xl bg-gradient-to-tr from-cyan-500 via-indigo-600 to-purple-600 flex items-center justify-center shadow-2xl">
+                    <i class="fa-solid fa-ship text-white text-2xl"></i>
+                </div>
+            </div>
+            <div>
+                <div class="flex flex-wrap items-center gap-2 mb-0.5">
+                    <span class="text-[10px] font-black px-2.5 py-0.5 rounded-full bg-gradient-to-r from-amber-500/20 to-rose-500/20 text-amber-300 border border-amber-500/40 uppercase tracking-widest">SIH 2026 · PID 26006</span>
+                    <span class="text-[11px] text-slate-400 font-medium">Ministry of Steel, Govt. of India</span>
+                </div>
+                <h1 class="text-xl font-black grad-cyan-purple glow-cyan tracking-tight leading-tight">
+                    AI Intelligent Freight Forecasting & Vessel Chartering Platform
+                </h1>
+                <p class="text-xs text-slate-500 mt-0.5">Bulk Cargo Procurement — Coking Coal / Iron Ore · India East Coast Corridors</p>
+            </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+            <div class="flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-400 text-xs font-bold">
+                <span class="relative flex h-2.5 w-2.5">
+                    <span class="ping-slow absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
+                </span>
+                XGBoost ML v3.4.1 — Active
+            </div>
+            <div class="flex items-center gap-2 px-4 py-2 rounded-full bg-cyan-500/10 border border-cyan-500/40 text-cyan-400 text-xs font-semibold">
+                <i class="fa-solid fa-database"></i> 13 Global Ports Ingested
+            </div>
+            <div class="flex items-center gap-2 px-4 py-2 rounded-full bg-purple-500/10 border border-purple-500/40 text-purple-400 text-xs font-semibold">
+                <i class="fa-solid fa-server"></i> Live Backend API
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- ═══════════════ NAV TABS ═══════════════ -->
+<nav class="z-40 sticky top-[72px] border-b border-white/5 bg-[#0a183580] backdrop-blur-xl px-6 flex gap-1 overflow-x-auto">
+    <button onclick="switchTab('predictor')" id="tab-predictor" class="tab-btn active flex items-center gap-2 px-5 py-4 text-sm font-semibold whitespace-nowrap">
+        <i class="fa-solid fa-compass-drafting text-cyan-400"></i> Procurement & Chartering Engine
+    </button>
+    <button onclick="switchTab('trends')" id="tab-trends" class="tab-btn flex items-center gap-2 px-5 py-4 text-sm text-slate-400 font-semibold whitespace-nowrap">
+        <i class="fa-solid fa-chart-line text-emerald-400"></i> Market Trends & BDI
+    </button>
+    <button onclick="switchTab('models')" id="tab-models" class="tab-btn flex items-center gap-2 px-5 py-4 text-sm text-slate-400 font-semibold whitespace-nowrap">
+        <i class="fa-solid fa-brain text-purple-400"></i> XGBoost Model Benchmarks
+    </button>
+    <button onclick="switchTab('ports')" id="tab-ports" class="tab-btn flex items-center gap-2 px-5 py-4 text-sm text-slate-400 font-semibold whitespace-nowrap">
+        <i class="fa-solid fa-anchor text-amber-400"></i> Ports & Fleet AIS
+    </button>
+</nav>
+
+<!-- ═══════════════ MAIN ═══════════════ -->
+<main class="relative z-10 max-w-[1600px] mx-auto px-6 py-8 space-y-8">
+
+<!-- ─────────────── TAB 1: DECISION ENGINE ─────────────── -->
+<section id="section-predictor" class="space-y-8">
+
+    <!-- Top Row: Input Panel + 3 KPI Cards -->
+    <div class="grid grid-cols-1 xl:grid-cols-4 gap-6">
+
+        <!-- ── Input Panel ── -->
+        <div class="glass kpi-card p-8 space-y-6 xl:col-span-1">
+            <div class="flex items-center justify-between pb-4 border-b border-white/8">
+                <div>
+                    <h2 class="text-base font-bold text-cyan-400 flex items-center gap-2 glow-cyan">
+                        <i class="fa-solid fa-sliders"></i> Procurement Parameters
+                    </h2>
+                    <p class="text-xs text-slate-500 mt-0.5">East Coast India trade lanes</p>
+                </div>
+            </div>
+
+            <div class="space-y-5 text-sm">
+                <div class="space-y-1.5">
+                    <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-widest">Origin ➔ East Coast Discharge Port</label>
+                    <select id="inputRoute" class="w-full px-4 py-3 text-sm">
+                        <option value="Gladstone to Visakhapatnam">Gladstone (AUS) ➔ Visakhapatnam — RINL Vizag</option>
+                        <option value="Newcastle to Dhamra">Newcastle (AUS) ➔ Dhamra — Tata Steel / SAIL</option>
+                        <option value="Richards Bay to Paradip">Mozambique / SA ➔ Paradip — SAIL Rourkela</option>
+                        <option value="South Africa to Gangavaram">South Africa ➔ Gangavaram — JSPL Angul</option>
+                        <option value="Tanjung Bara to Haldia">Tanjung Bara (IDN) ➔ Haldia — SAIL Durgapur</option>
+                        <option value="Baltimore to Paradip">Baltimore (USA) ➔ Paradip — SAIL Rourkela</option>
+                        <option value="Taman to Gopalpur">Taman (RUS) ➔ Gopalpur — Jindal / Tata</option>
+                        <option value="Gladstone to Sagar - Sandheads">Gladstone (AUS) ➔ Sagar-Sandheads Transshipment</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="space-y-1.5">
+                        <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-widest">Vessel Class</label>
+                        <select id="inputVesselClass" class="w-full px-3 py-2.5 text-sm">
+                            <option value="Capesize">Capesize 180k DWT</option>
+                            <option value="Panamax">Panamax 75k DWT</option>
+                            <option value="Supramax">Supramax 55k DWT</option>
+                            <option value="Handysize">Handysize 35k DWT</option>
+                        </select>
+                    </div>
+                    <div class="space-y-1.5">
+                        <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-widest">Cargo (MT)</label>
+                        <input type="number" id="inputCargo" value="165000" class="w-full px-3 py-2.5">
+                    </div>
+                </div>
+
+                <!-- BDI Slider -->
+                <div class="space-y-2">
+                    <div class="flex justify-between items-center">
+                        <label class="text-[11px] font-bold text-slate-400 uppercase tracking-widest">Baltic Dry Index (BDI)</label>
+                        <span id="bdiValDisplay" class="text-base font-black text-cyan-400 glow-cyan mono">2,150</span>
+                    </div>
+                    <input type="range" id="inputBDI" min="500" max="5000" step="50" value="2150" class="w-full h-2"
+                        oninput="document.getElementById('bdiValDisplay').innerText=Number(this.value).toLocaleString()">
+                    <div class="flex justify-between text-[10px] text-slate-600">
+                        <span>500 (Bust)</span><span>2,500 (Avg)</span><span>5,000 (Boom)</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="space-y-1.5">
+                        <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-widest">VLSFO ($/t)</label>
+                        <input type="number" id="inputBunker" value="620" class="w-full px-3 py-2.5">
+                    </div>
+                    <div class="space-y-1.5">
+                        <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-widest">Contract Type</label>
+                        <select id="inputContract" class="w-full px-3 py-2.5 text-sm">
+                            <option value="Spot Charter">Spot Voyage</option>
+                            <option value="3-Month Charter">3-Month TC</option>
+                            <option value="COA Contract">COA</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button onclick="runPrediction()" class="btn-neon w-full text-white font-black py-4 rounded-2xl flex items-center justify-center gap-3 text-sm tracking-wide">
+                    <i class="fa-solid fa-wand-magic-sparkles text-base"></i>
+                    Run AI Procurement Analysis
+                </button>
+            </div>
+        </div>
+
+        <!-- ── 3 KPI Cards ── -->
+        <div class="xl:col-span-3 grid grid-cols-1 sm:grid-cols-3 gap-6 content-start">
+
+            <!-- KPI 1 -->
+            <div class="glass kpi-card p-7 space-y-3 border-l-4 border-neon-cyan">
+                <div class="flex items-center justify-between">
+                    <p class="text-[11px] font-bold text-slate-400 uppercase tracking-widest">Forecasted Freight Rate</p>
+                    <span class="w-9 h-9 rounded-xl bg-cyan-500/15 flex items-center justify-center">
+                        <i class="fa-solid fa-dollar-sign text-cyan-400"></i>
+                    </span>
+                </div>
+                <div class="text-4xl font-black text-cyan-400 glow-cyan leading-none" id="resRate">$47.85</div>
+                <p class="text-xs text-slate-500">per metric tonne — XGBoost inference</p>
+                <div class="pt-1 border-t border-white/5 text-xs text-slate-400" id="resTotalCost">Total Invoice: $7,895,250</div>
+            </div>
+
+            <!-- KPI 2 -->
+            <div class="glass kpi-card p-7 space-y-3 border-l-4 border-neon-emerald">
+                <div class="flex items-center justify-between">
+                    <p class="text-[11px] font-bold text-slate-400 uppercase tracking-widest">Daily TCE Earnings</p>
+                    <span class="w-9 h-9 rounded-xl bg-emerald-500/15 flex items-center justify-center">
+                        <i class="fa-solid fa-ship text-emerald-400"></i>
+                    </span>
+                </div>
+                <div class="text-4xl font-black text-emerald-400 glow-emerald leading-none" id="resTCE">$25,400</div>
+                <p class="text-xs text-slate-500">time-charter equivalent / day</p>
+                <div class="pt-1 border-t border-white/5 text-xs text-slate-400" id="resTransit">18 Days · 5,200 NM</div>
+            </div>
+
+            <!-- KPI 3 -->
+            <div class="glass kpi-card p-7 space-y-3 border-l-4 border-neon-amber">
+                <div class="flex items-center justify-between">
+                    <p class="text-[11px] font-bold text-slate-400 uppercase tracking-widest">Demurrage Exposure</p>
+                    <span class="w-9 h-9 rounded-xl bg-amber-500/15 flex items-center justify-center">
+                        <i class="fa-solid fa-triangle-exclamation text-amber-400"></i>
+                    </span>
+                </div>
+                <div class="text-4xl font-black text-amber-400 glow-amber leading-none" id="resDemurrage">$70,000</div>
+                <p class="text-xs text-slate-500">maximum demurrage liability</p>
+                <div class="pt-1 border-t border-white/5 text-xs text-slate-400" id="resQueue">Est. 2.5 Days Port Queue</div>
+            </div>
+
+            <!-- Steel Plant Banner -->
+            <div class="sm:col-span-3 glass-flat p-5 flex flex-wrap items-center justify-between gap-4 border border-cyan-500/20">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-cyan-500/15 border border-cyan-500/30 flex items-center justify-center">
+                        <i class="fa-solid fa-industry text-cyan-400 text-sm"></i>
+                    </div>
+                    <div>
+                        <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Consuming Steel Plant</p>
+                        <p class="text-sm font-bold text-slate-100" id="resSteelPlant">RINL Vizag Steel / NMDC</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center">
+                        <i class="fa-solid fa-boxes-stacked text-amber-400 text-sm"></i>
+                    </div>
+                    <div>
+                        <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Raw Material Corridor</p>
+                        <p class="text-sm font-bold text-amber-400" id="resRawMaterial">Coking Coal · 4.5M MT/yr</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-purple-500/15 border border-purple-500/30 flex items-center justify-center">
+                        <i class="fa-solid fa-route text-purple-400 text-sm"></i>
+                    </div>
+                    <div>
+                        <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">XGBoost 30-Day Forecast</p>
+                        <p class="text-sm font-bold text-purple-400" id="resFutureRate">$51.68 / MT projected</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── Strategic Charter Contract Savings ── -->
+    <div class="glass p-8 space-y-6 border border-emerald-500/20">
+        <div class="flex items-center justify-between flex-wrap gap-3">
+            <div>
+                <h3 class="text-base font-bold text-slate-100 flex items-center gap-2">
+                    <i class="fa-solid fa-hand-holding-dollar text-emerald-400 text-lg"></i>
+                    Strategic Charter Contract Savings Analysis
+                    <span class="text-[10px] text-slate-500 font-normal">SIH PID 26006 — Reactive to Proactive Procurement</span>
+                </h3>
+                <p class="text-xs text-slate-500 mt-1">Quantifying financial benefit of transitioning from single-spot charters to mid-term and COA contracts</p>
+            </div>
+            <div class="px-5 py-2 rounded-2xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 text-sm font-black glow-emerald" id="resSavingsAmount">
+                Projected Savings: $947,100
+            </div>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- Spot -->
+            <div class="glass-flat p-5 space-y-2 relative overflow-hidden">
+                <div class="shimmer absolute inset-0 rounded-2xl"></div>
+                <div class="relative space-y-1">
+                    <p class="text-[11px] font-bold text-slate-500 uppercase tracking-widest">Single Spot Charter</p>
+                    <p class="text-3xl font-black text-slate-200 mono" id="resSpotRate">$50.72</p>
+                    <p class="text-[10px] text-slate-500">per metric tonne</p>
+                    <div class="pt-2 border-t border-white/5">
+                        <p class="text-[11px] font-semibold text-slate-400" id="resSpotTotal">$8,368,800 total</p>
+                    </div>
+                </div>
+            </div>
+            <!-- 3-Mo -->
+            <div class="glass-flat p-5 space-y-2 border border-cyan-500/25 relative overflow-hidden">
+                <div class="shimmer absolute inset-0 rounded-2xl"></div>
+                <div class="relative space-y-1">
+                    <p class="text-[11px] font-bold text-cyan-600 uppercase tracking-widest">3-Month Voyage Charter</p>
+                    <p class="text-3xl font-black text-cyan-400 mono glow-cyan" id="resShortRate">$47.85</p>
+                    <p class="text-[10px] text-slate-500">per metric tonne</p>
+                    <div class="pt-2 border-t border-cyan-500/20">
+                        <p class="text-[11px] font-semibold text-cyan-600" id="resShortTotal">$7,895,250 total</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Mid-term — RECOMMENDED -->
+            <div class="relative p-5 space-y-2 rounded-2xl overflow-hidden border border-emerald-500/50"
+                 style="background: linear-gradient(135deg, rgba(16,185,129,.12), rgba(6,182,212,.06));">
+                <div class="absolute top-2 right-2 text-[9px] font-black px-2 py-0.5 rounded-full bg-emerald-500/25 text-emerald-300 border border-emerald-500/40 uppercase tracking-widest">Optimal</div>
+                <p class="text-[11px] font-bold text-emerald-500 uppercase tracking-widest">6-Month Mid-Term Charter</p>
+                <p class="text-3xl font-black text-emerald-400 mono glow-emerald" id="resMidRate">$44.98</p>
+                <p class="text-[10px] text-slate-500">per metric tonne</p>
+                <div class="pt-2 border-t border-emerald-500/20">
+                    <p class="text-[11px] font-bold text-emerald-400" id="resMidTotal">$7,421,700 total</p>
+                </div>
+            </div>
+            <!-- COA -->
+            <div class="glass-flat p-5 space-y-2 border border-purple-500/25 relative overflow-hidden">
+                <div class="shimmer absolute inset-0 rounded-2xl"></div>
+                <div class="relative space-y-1">
+                    <p class="text-[11px] font-bold text-purple-500 uppercase tracking-widest">Contract of Affreightment</p>
+                    <p class="text-3xl font-black text-purple-400 mono glow-purple" id="resCOARate">$43.54</p>
+                    <p class="text-[10px] text-slate-500">per metric tonne</p>
+                    <div class="pt-2 border-t border-purple-500/20">
+                        <p class="text-[11px] font-semibold text-purple-400" id="resCOATotal">$7,184,100 total</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── Module A, B, C, D ── 2×2 grid -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <!-- MODULE A -->
+        <div class="glass p-7 space-y-5 border border-cyan-500/20">
+            <div class="flex items-center justify-between flex-wrap gap-3">
+                <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+                    <span class="w-7 h-7 rounded-lg bg-cyan-500/20 flex items-center justify-center">
+                        <i class="fa-solid fa-clock text-cyan-400 text-xs"></i>
+                    </span>
+                    Module A — Optimal Market Entry Timing
+                </h3>
+                <span class="px-3 py-1 rounded-full text-xs font-black border" id="resEntryBadge">LOCK IN NOW</span>
+            </div>
+            <div class="rounded-2xl p-5 space-y-3" style="background:rgba(6,182,212,.05); border:1px solid rgba(6,182,212,.15)">
+                <p class="text-sm font-black text-slate-100" id="resEntryTitle">Loading recommendation...</p>
+                <p class="text-[11px] font-bold text-cyan-400 mono" id="resEntryWindow">Optimal Entry Window</p>
+                <p class="text-xs text-slate-400 leading-relaxed" id="resEntryRationale">Running XGBoost analysis...</p>
+            </div>
+        </div>
+
+        <!-- MODULE B -->
+        <div class="glass p-7 space-y-5 border border-purple-500/20">
+            <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-purple-500/20 flex items-center justify-center">
+                    <i class="fa-solid fa-shield-halved text-purple-400 text-xs"></i>
+                </span>
+                Module B — Vessel Type & Dual-Port Feasibility Engine
+            </h3>
+
+            <div class="grid grid-cols-2 gap-4 text-xs">
+                <div class="rounded-xl p-4 space-y-2" style="background:rgba(139,92,246,.05); border:1px solid rgba(139,92,246,.15)">
+                    <p class="font-bold text-slate-400 uppercase tracking-wider text-[10px]">Draft Verification</p>
+                    <div class="space-y-1.5">
+                        <div class="flex justify-between"><span class="text-slate-500">Vessel Draft</span><b id="resVesselDraft" class="text-cyan-400">18.0 m</b></div>
+                        <div class="flex justify-between"><span class="text-slate-500">Loading Port</span><b id="resOrigDraft" class="text-slate-300">—</b></div>
+                        <div class="flex justify-between"><span class="text-slate-500">Discharge Port</span><b id="resDestDraft" class="text-slate-300">—</b></div>
+                    </div>
+                    <div class="pt-2 border-t border-white/5 font-black text-xs" id="resDraftStatus">
+                        <span class="text-emerald-400"><i class="fa-solid fa-circle-check"></i> Draft Feasible</span>
+                    </div>
+                </div>
+
+                <div class="rounded-xl p-4 space-y-2" style="background:rgba(139,92,246,.05); border:1px solid rgba(139,92,246,.15)">
+                    <p class="font-bold text-slate-400 uppercase tracking-wider text-[10px]">Alternative Vessel Ranking</p>
+                    <div id="resVesselRanking" class="space-y-1.5">
+                        <div class="flex justify-between text-slate-500"><span>Loading...</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MODULE C -->
+        <div class="glass p-7 space-y-5 border border-amber-500/20">
+            <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-amber-500/20 flex items-center justify-center">
+                    <i class="fa-solid fa-hourglass-half text-amber-400 text-xs"></i>
+                </span>
+                Module C — Idle Scenario & Demurrage Mitigation
+            </h3>
+            <ul id="resIdleStrategies" class="space-y-3">
+                <li class="flex gap-3 items-start text-xs text-slate-400"><i class="fa-solid fa-spinner fa-spin text-amber-400 mt-0.5"></i><span>Loading strategies...</span></li>
+            </ul>
+        </div>
+
+        <!-- MODULE D -->
+        <div class="glass p-7 space-y-5 border border-rose-500/20">
+            <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-rose-500/20 flex items-center justify-center">
+                    <i class="fa-solid fa-triangle-exclamation text-rose-400 text-xs"></i>
+                </span>
+                Module D — Risk & Disruption Early Warning System
+            </h3>
+            <div id="resRiskAlerts" class="space-y-3">
+                <div class="flex gap-3 items-start text-xs text-slate-400"><i class="fa-solid fa-spinner fa-spin text-rose-400 mt-0.5"></i><span>Scanning weather & cyclone feeds...</span></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ─────────────── TAB 2: TRENDS ─────────────── -->
+<section id="section-trends" class="hidden space-y-6">
+    <div class="glass p-8 space-y-4">
+        <div class="flex items-center justify-between">
+            <div>
+                <h2 class="text-base font-bold text-cyan-400 glow-cyan flex items-center gap-2">
+                    <i class="fa-solid fa-chart-line"></i>
+                    Historical BDI & Trade Route Freight Rates
+                </h2>
+                <p class="text-xs text-slate-500 mt-0.5">2015 – 2025 · Monthly averages · All major East Coast corridors</p>
+            </div>
+        </div>
+        <div style="height:480px"><canvas id="historicalChart"></canvas></div>
+    </div>
+</section>
+
+<!-- ─────────────── TAB 3: MODEL BENCHMARKS ─────────────── -->
+<section id="section-models" class="hidden space-y-6">
+    <div class="grid grid-cols-1 xl:grid-cols-2 gap-6">
+        <div class="glass p-8 space-y-6">
+            <div>
+                <h2 class="text-base font-bold text-cyan-400 glow-cyan flex items-center gap-2">
+                    <i class="fa-solid fa-brain"></i> SIH 26006 — Model Accuracy Benchmarks
+                </h2>
+                <p class="text-xs text-slate-500 mt-1">Validation dataset · 2022–2024 holdout · All models trained on Ministry of Steel procurement corridors</p>
+            </div>
+            <div class="scroll-x">
+                <table class="w-full text-left text-xs border-collapse min-w-[560px]">
+                    <thead>
+                        <tr class="border-b border-white/8">
+                            <th class="py-3 px-4 text-slate-400 font-bold uppercase tracking-wider">Architecture</th>
+                            <th class="py-3 px-4 text-slate-400 font-bold uppercase tracking-wider">Val R²</th>
+                            <th class="py-3 px-4 text-slate-400 font-bold uppercase tracking-wider">MAE ($/t)</th>
+                            <th class="py-3 px-4 text-slate-400 font-bold uppercase tracking-wider">Accuracy</th>
+                            <th class="py-3 px-4 text-slate-400 font-bold uppercase tracking-wider">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-white/5 mono" id="metricsTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+        <div class="glass p-8 space-y-4">
+            <h2 class="text-base font-bold text-cyan-400 glow-cyan flex items-center gap-2">
+                <i class="fa-solid fa-chart-bar"></i> XGBoost Feature Importance
+            </h2>
+            <p class="text-xs text-slate-500">Contribution weights — 300 gradient-boosted decision trees</p>
+            <div style="height:320px"><canvas id="featureImportanceChart"></canvas></div>
+        </div>
+    </div>
+</section>
+
+<!-- ─────────────── TAB 4: PORTS & FLEET ─────────────── -->
+<section id="section-ports" class="hidden space-y-6">
+    <div class="grid grid-cols-1 xl:grid-cols-2 gap-6">
+
+        <!-- Ports Table -->
+        <div class="glass p-8 space-y-5">
+            <div>
+                <h2 class="text-base font-bold text-cyan-400 glow-cyan flex items-center gap-2">
+                    <i class="fa-solid fa-anchor"></i> Global Origin & Indian East Coast Port Capabilities
+                </h2>
+                <p class="text-xs text-slate-500 mt-1">Draft limits, DWT capacities & handling speeds — live from database</p>
+            </div>
+            <div class="scroll-x scroll-y max-h-[500px]">
+                <table class="w-full text-left text-xs border-collapse min-w-[500px]">
+                    <thead>
+                        <tr class="border-b border-white/8 sticky top-0 bg-[#0a1835]">
+                            <th class="py-3 px-3 text-slate-400 font-bold uppercase tracking-wider">Port</th>
+                            <th class="py-3 px-3 text-slate-400 font-bold uppercase tracking-wider">Country</th>
+                            <th class="py-3 px-3 text-slate-400 font-bold uppercase tracking-wider">Max Draft (km)</th>
+                            <th class="py-3 px-3 text-slate-400 font-bold uppercase tracking-wider">Max DWT</th>
+                            <th class="py-3 px-3 text-slate-400 font-bold uppercase tracking-wider">Handling (TPD)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-white/5" id="portsTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Fleet Table -->
+        <div class="glass p-8 space-y-5">
+            <div>
+                <h2 class="text-base font-bold text-cyan-400 glow-cyan flex items-center gap-2">
+                    <i class="fa-solid fa-ship"></i> Active Vessel Fleet — AIS Tracking
+                </h2>
+                <p class="text-xs text-slate-500 mt-1">Vessel registry · DWT ratings · Current availability & speed</p>
+            </div>
+            <div class="scroll-x scroll-y max-h-[500px]">
+                <table class="w-full text-left text-xs border-collapse min-w-[460px]">
+                    <thead>
+                        <tr class="border-b border-white/8 sticky top-0 bg-[#0a1835]">
+                            <th class="py-3 px-3 text-slate-400 font-bold uppercase tracking-wider">Vessel</th>
+                            <th class="py-3 px-3 text-slate-400 font-bold uppercase tracking-wider">Class</th>
+                            <th class="py-3 px-3 text-slate-400 font-bold uppercase tracking-wider">DWT</th>
+                            <th class="py-3 px-3 text-slate-400 font-bold uppercase tracking-wider">Speed</th>
+                            <th class="py-3 px-3 text-slate-400 font-bold uppercase tracking-wider">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-white/5" id="fleetTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="relative z-10 mt-12 border-t border-white/5 bg-[#060f28cc] backdrop-blur-xl px-6 py-6">
+    <div class="max-w-[1600px] mx-auto flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
+        <div class="flex items-center gap-2">
+            <i class="fa-solid fa-ship text-cyan-500 opacity-60"></i>
+            <span>Smart India Hackathon (SIH 2026) · Problem Statement PID: <b class="text-cyan-500">26006</b> · Ministry of Steel, Govt. of India</span>
+        </div>
+        <div class="flex items-center gap-4">
+            <span class="flex items-center gap-1"><i class="fa-solid fa-brain text-purple-500 opacity-60"></i> XGBoost ML Backend</span>
+            <span class="flex items-center gap-1"><i class="fa-brands fa-python text-cyan-500 opacity-60"></i> Flask REST API</span>
+            <span class="flex items-center gap-1"><i class="fa-solid fa-cube text-indigo-500 opacity-60"></i> Three.js 3D Ocean</span>
+        </div>
+    </div>
+</footer>
+
+<!-- ═══════════════ THREE.JS 3D WAVES ═══════════════ -->
+<script>
+(function () {
+    const canvas = document.getElementById('canvas3d');
+    const scene   = new THREE.Scene();
+    scene.fog = new THREE.FogExp2(0x020817, 0.0012);
+
+    const cam = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 1, 3000);
+    cam.position.set(0, 200, 550);
+    cam.lookAt(0, 0, 0);
+
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+    renderer.setSize(innerWidth, innerHeight);
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+
+    // Primary wave mesh — cyan particles
+    const geo1 = new THREE.PlaneGeometry(2400, 2400, 100, 100);
+    geo1.rotateX(-Math.PI / 2);
+    const mat1 = new THREE.PointsMaterial({ color: 0x06b6d4, size: 2.4, transparent: true, opacity: 0.65 });
+    const mesh1 = new THREE.Points(geo1, mat1);
+    scene.add(mesh1);
+
+    // Secondary wave mesh — purple accent
+    const geo2 = new THREE.PlaneGeometry(2400, 2400, 60, 60);
+    geo2.rotateX(-Math.PI / 2);
+    const mat2 = new THREE.PointsMaterial({ color: 0x8b5cf6, size: 1.6, transparent: true, opacity: 0.35 });
+    const mesh2 = new THREE.Points(geo2, mat2);
+    mesh2.position.y = -20;
+    scene.add(mesh2);
+
+    const pos1 = geo1.attributes.position;
+    const pos2 = geo2.attributes.position;
+    const clock = new THREE.Clock();
+
+    function animate() {
+        requestAnimationFrame(animate);
+        const t = clock.getElapsedTime();
+
+        for (let i = 0; i < pos1.count; i++) {
+            const x = pos1.getX(i), z = pos1.getZ(i);
+            pos1.setY(i,
+                Math.sin(x * 0.012 + t * 1.4) * 16 +
+                Math.cos(z * 0.010 + t * 1.1) * 12 +
+                Math.sin((x + z) * 0.008 + t * 0.9) * 8
+            );
+        }
+        pos1.needsUpdate = true;
+
+        for (let i = 0; i < pos2.count; i++) {
+            const x = pos2.getX(i), z = pos2.getZ(i);
+            pos2.setY(i,
+                Math.cos(x * 0.015 + t * 1.7) * 14 +
+                Math.sin(z * 0.012 + t * 1.3) * 10
+            );
+        }
+        pos2.needsUpdate = true;
+
+        mesh1.rotation.y = t * 0.025;
+        mesh2.rotation.y = -t * 0.018;
+
+        renderer.render(scene, cam);
+    }
+    animate();
+
+    window.addEventListener('resize', () => {
+        cam.aspect = innerWidth / innerHeight;
+        cam.updateProjectionMatrix();
+        renderer.setSize(innerWidth, innerHeight);
+    });
+})();
+</script>
+
+<!-- ═══════════════ APP LOGIC ═══════════════ -->
+<script>
+let historicalChartInst = null, featureChartInst = null;
+
+function switchTab(id) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    ['predictor','trends','models','ports'].forEach(s => {
+        document.getElementById('section-' + s).classList.toggle('hidden', s !== id);
+    });
+    if (id === 'trends'  && !historicalChartInst) loadHistorical();
+    if (id === 'models'  && !featureChartInst)   loadMetrics();
+    if (id === 'ports')                            loadPortsFleet();
+}
+
+async function runPrediction() {
+    const payload = {
+        route:             document.getElementById('inputRoute').value,
+        vessel_class:      document.getElementById('inputVesselClass').value,
+        cargo_qty:         parseFloat(document.getElementById('inputCargo').value) || 165000,
+        bdi:               parseFloat(document.getElementById('inputBDI').value) || 2150,
+        bunker_price:      parseFloat(document.getElementById('inputBunker').value) || 620,
+        contract_duration: document.getElementById('inputContract').value
+    };
+
+    const res  = await fetch('/api/v1/predict', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload) });
+    const data = await res.json();
+    if (data.status !== 'success') return;
+
+    // ── KPI ──
+    document.getElementById('resRate').textContent      = `$${data.predicted_freight_rate_usd_mt.toFixed(2)}`;
+    document.getElementById('resTotalCost').textContent = `Total Freight Invoice: $${data.total_freight_cost_usd.toLocaleString('en-US')}`;
+    document.getElementById('resTCE').textContent       = `$${data.daily_tce_usd_day.toLocaleString('en-US')}`;
+    document.getElementById('resTransit').textContent   = `${data.transit_days} Transit Days · ${data.distance_nm.toLocaleString()} NM`;
+    document.getElementById('resDemurrage').textContent = `$${data.demurrage_risk_usd.toLocaleString()}`;
+    document.getElementById('resQueue').textContent     = `Est. ${data.est_queue_days} Days Queue · ${data.discharge_days}d discharge`;
+
+    // ── Steel Plant & Corridor ──
+    document.getElementById('resSteelPlant').textContent  = data.steel_plant_consumer;
+    document.getElementById('resRawMaterial').textContent = `${data.raw_material} · ${data.annual_demand_mt}M MT/yr`;
+    document.getElementById('resFutureRate').textContent  = `$${data.future_30d_rate_usd.toFixed(2)} / MT projected (30d)`;
+
+    // ── Contract Savings ──
+    const cc = data.contract_comparison;
+    document.getElementById('resSavingsAmount').textContent = `Projected Savings: $${cc.projected_cost_savings_usd.toLocaleString('en-US')}`;
+    document.getElementById('resSpotRate').textContent      = `$${cc.spot_rate_usd.toFixed(2)}`;
+    document.getElementById('resSpotTotal').textContent     = `$${cc.spot_total_usd.toLocaleString('en-US')} total`;
+    document.getElementById('resShortRate').textContent     = `$${cc.short_term_rate_usd.toFixed(2)}`;
+    document.getElementById('resShortTotal').textContent    = `$${cc.short_term_total_usd.toLocaleString('en-US')} total`;
+    document.getElementById('resMidRate').textContent       = `$${cc.mid_term_rate_usd.toFixed(2)}`;
+    document.getElementById('resMidTotal').textContent      = `$${cc.mid_term_total_usd.toLocaleString('en-US')} total`;
+    document.getElementById('resCOARate').textContent       = `$${cc.coa_rate_usd.toFixed(2)}`;
+    document.getElementById('resCOATotal').textContent      = `$${cc.coa_total_usd.toLocaleString('en-US')} total`;
+
+    // ── Module A ──
+    document.getElementById('resEntryBadge').textContent    = data.entry_recommendation;
+    document.getElementById('resEntryBadge').className      = `px-3 py-1 rounded-full text-[10px] font-black border ${data.entry_badge}`;
+    document.getElementById('resEntryTitle').textContent    = data.entry_recommendation;
+    document.getElementById('resEntryWindow').textContent   = data.entry_window;
+    document.getElementById('resEntryRationale').textContent = data.entry_rationale;
+
+    // ── Module B ──
+    document.getElementById('resVesselDraft').textContent = `${data.vessel_draft_m} m`;
+    document.getElementById('resOrigDraft').textContent   = `${data.origin_draft_m} m limit`;
+    document.getElementById('resDestDraft').textContent   = `${data.dest_draft_m} m limit`;
+    document.getElementById('resDraftStatus').innerHTML   = data.is_feasible
+        ? `<span class="text-emerald-400"><i class="fa-solid fa-circle-check mr-1"></i>Draft Compliant</span>`
+        : `<span class="text-rose-400"><i class="fa-solid fa-circle-xmark mr-1"></i>${data.feasibility_notes[0]}</span>`;
+
+    const rDiv = document.getElementById('resVesselRanking');
+    rDiv.innerHTML = '';
+    data.vessel_evaluations.forEach(v => {
+        const ok = v.feasible;
+        rDiv.innerHTML += `
+            <div class="flex justify-between items-center">
+                <span class="${ok ? 'text-slate-300' : 'text-slate-500 line-through'}">${v.vessel_class} (${v.max_draft_m}m)</span>
+                <span class="font-bold ${ok ? 'text-emerald-400' : 'text-rose-500'}">
+                    $${v.rate_usd_mt}/t <i class="fa-solid ${ok ? 'fa-check' : 'fa-xmark'} ml-1"></i>
+                </span>
+            </div>`;
+    });
+
+    // ── Module C ──
+    const ul = document.getElementById('resIdleStrategies');
+    ul.innerHTML = '';
+    data.idle_mitigation_strategies.forEach(s => {
+        ul.innerHTML += `<li class="flex items-start gap-3 text-xs text-slate-300">
+            <i class="fa-solid fa-check-double text-amber-400 mt-0.5 flex-shrink-0"></i><span>${s}</span>
+        </li>`;
+    });
+
+    // ── Module D ──
+    const ad = document.getElementById('resRiskAlerts');
+    ad.innerHTML = '';
+    data.risk_alerts.forEach(a => {
+        const isHigh = ['HIGH','CRITICAL'].includes(a.level);
+        ad.innerHTML += `
+        <div class="p-4 rounded-2xl text-xs space-y-1 border ${isHigh ? 'bg-rose-500/10 border-rose-500/30 text-rose-300' : 'bg-emerald-500/8 border-emerald-500/20 text-emerald-300'}">
+            <div class="flex items-center justify-between font-black">
+                <span>${a.type}</span>
+                <span class="text-[9px] uppercase tracking-widest font-black px-2 py-0.5 rounded-full ${isHigh ? 'bg-rose-500/25' : 'bg-emerald-500/20'}">${a.level}</span>
+            </div>
+            <p class="opacity-80 leading-relaxed">${a.msg}</p>
+        </div>`;
+    });
+}
+
+async function loadHistorical() {
+    const { dates, routes, bdi } = await fetch('/api/v1/historical').then(r => r.json());
+    const ctx = document.getElementById('historicalChart').getContext('2d');
+    const colors = ['#06b6d4','#10b981','#8b5cf6','#f59e0b','#f43f5e','#3b82f6'];
+    const datasets = [{ label:'BDI Index', data: bdi, borderColor:'#f59e0b', borderWidth:2, yAxisID:'bdi', tension:.35, pointRadius:0 }];
+    let i=0;
+    Object.entries(routes).forEach(([r, vals]) => {
+        datasets.push({ label: r, data: vals, borderColor: colors[i++ % colors.length], borderWidth:2, yAxisID:'rate', tension:.35, pointRadius:0 });
+    });
+    historicalChartInst = new Chart(ctx, {
+        type:'line',
+        data:{ labels:dates, datasets },
+        options:{
+            responsive:true, maintainAspectRatio:false,
+            interaction:{ mode:'index', intersect:false },
+            plugins:{ legend:{ labels:{ color:'#94a3b8', boxWidth:12 } } },
+            scales:{
+                bdi:  { type:'linear', position:'left',  grid:{ color:'#0f2348' }, ticks:{ color:'#f59e0b' }, title:{ display:true, text:'BDI Index', color:'#f59e0b' } },
+                rate: { type:'linear', position:'right', grid:{ drawOnChartArea:false }, ticks:{ color:'#06b6d4', callback:v=>'$'+v }, title:{ display:true, text:'USD / MT', color:'#06b6d4' } },
+                x:    { grid:{ color:'#0f2348' }, ticks:{ color:'#64748b', maxTicksLimit:16 } }
+            }
+        }
+    });
+}
+
+async function loadMetrics() {
+    const data = await fetch('/api/v1/metrics').then(r => r.json());
+    const tbody = document.getElementById('metricsTableBody');
+    tbody.innerHTML = '';
+    data.models.forEach(m => {
+        const active = m.status.includes('Active');
+        tbody.innerHTML += `
+            <tr class="${active ? 'bg-emerald-500/5' : ''}">
+                <td class="py-3 px-4 font-bold ${active ? 'text-emerald-300' : 'text-slate-300'}">${m.name}</td>
+                <td class="py-3 px-4 text-cyan-400">${m.r2.toFixed(4)}</td>
+                <td class="py-3 px-4 text-slate-300">${m.mae}</td>
+                <td class="py-3 px-4 font-black text-emerald-400">${m.accuracy}</td>
+                <td class="py-3 px-4">
+                    <span class="px-2 py-0.5 rounded-full text-[10px] font-bold border
+                    ${active ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40' : 'bg-slate-800 text-slate-400 border-slate-700'}">
+                    ${m.status}</span>
+                </td>
+            </tr>`;
+    });
+    const ctx = document.getElementById('featureImportanceChart').getContext('2d');
+    featureChartInst = new Chart(ctx, {
+        type:'bar',
+        data:{
+            labels: data.top_features.map(f => f.feature),
+            datasets:[{ label:'Importance %', data: data.top_features.map(f => f.weight),
+                backgroundColor: ['rgba(6,182,212,.8)','rgba(99,102,241,.8)','rgba(139,92,246,.8)','rgba(16,185,129,.8)','rgba(245,158,11,.8)','rgba(244,63,94,.8)'] }]
+        },
+        options:{
+            indexAxis:'y', responsive:true, maintainAspectRatio:false,
+            plugins:{ legend:{ display:false } },
+            scales:{
+                x:{ grid:{ color:'#0f2348' }, ticks:{ color:'#64748b' } },
+                y:{ grid:{ color:'#0f2348' }, ticks:{ color:'#cbd5e1', font:{ size:10 } } }
+            }
+        }
+    });
+}
+
+async function loadPortsFleet() {
+    const [ports, fleet] = await Promise.all([
+        fetch('/api/v1/ports').then(r=>r.json()),
+        fetch('/api/v1/fleet').then(r=>r.json())
+    ]);
+
+    const pb = document.getElementById('portsTableBody');
+    pb.innerHTML = '';
+    ports.forEach(p => {
+        pb.innerHTML += `
+            <tr class="hover:bg-white/3 transition">
+                <td class="py-3 px-3 font-bold text-cyan-400">${p.port_name}</td>
+                <td class="py-3 px-3 text-slate-400">${p.country}</td>
+                <td class="py-3 px-3 text-slate-300">${p.max_draft ? (p.max_draft/1000).toFixed(4) : '-'} km</td>
+                <td class="py-3 px-3 text-slate-300">${p.max_dwt ? p.max_dwt.toLocaleString() : '-'}</td>
+                <td class="py-3 px-3 font-bold text-emerald-400">${p.cargo_handling_rate ? p.cargo_handling_rate.toLocaleString() : '-'}</td>
+            </tr>`;
+    });
+
+    const fb = document.getElementById('fleetTableBody');
+    fb.innerHTML = '';
+    fleet.forEach(v => {
+        const ok = ['Transit','Available'].some(s => (v.availability||'').includes(s));
+        fb.innerHTML += `
+            <tr class="hover:bg-white/3 transition">
+                <td class="py-3 px-3 font-bold text-slate-200">${v.vessel_name}</td>
+                <td class="py-3 px-3 text-cyan-400">${v.vessel_class}</td>
+                <td class="py-3 px-3 mono text-slate-300">${v.dwt ? v.dwt.toLocaleString() : '-'}</td>
+                <td class="py-3 px-3 text-slate-300">${v.speed||'13.5'} kts</td>
+                <td class="py-3 px-3">
+                    <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${ok ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/30' : 'bg-amber-500/15 text-amber-300 border border-amber-500/30'}">
+                    ${v.availability||'Underway'}</span>
+                </td>
+            </tr>`;
+    });
+}
+
+window.addEventListener('DOMContentLoaded', () => runPrediction());
+</script>
+</body>
+</html>

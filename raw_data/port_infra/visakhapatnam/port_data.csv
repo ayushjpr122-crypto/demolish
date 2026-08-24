@@ -1,0 +1,2 @@
+port_id,port_name,country,max_loa,max_beam,max_draft,channel_depth,max_dwt,berth_length,cargo_handling_rate,cargo_equipment,tidal_restrictions,daylight_restrictions,pilotage_restrictions,weather_restrictions,avg_loading_time,avg_discharge_time
+2,Visakhapatnam,India,320.0,50.0,18.1,20.0,200000,4200.0,70000.0,"Outer harbour mechanized conveyor, grab unloaders, rail mounted quay cranes",Tidal range 0.5m to 2.2m,24/7 navigation in outer harbour,Compulsory pilotage,Inner harbour protected naturally; outer harbour open to Bay of Bengal swell,38.0,48.0
